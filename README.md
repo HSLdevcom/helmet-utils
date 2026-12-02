@@ -14,6 +14,15 @@ You can install the package directly from the GitHub repository using pip. **EMM
 python -m pip install git+https://github.com/HSLdevcom/helmet-utils.git
 ```
 
+Install the optional plotting dependency for LAM workflows with the `lam` extra,
+or the machine-learning dependencies for zonedata prediction with the
+`prediction` extra:
+
+```sh
+python -m pip install "helmet_utils[lam]"
+python -m pip install "helmet_utils[prediction]"
+```
+
 To update the package, first uninstall it, then reinstall. This is to circumvent version numbering issues
 
 ```sh

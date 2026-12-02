@@ -205,7 +205,7 @@ class ZoneData():
             return None
         return int(np.ceil(wrk_pop / wrk_pop_target))
 
-    def splitter(
+    def split_zones_and_recalculate(
         self,
         network: emme_network.EmmeNetwork,
         zones_to_split: list,
@@ -218,6 +218,54 @@ class ZoneData():
         new_zone_id: str = "SIJ2023",
         zone_id_column: Optional[str] = "SIJ_ID",
     ):
+        """Create centroids for selected zones and recalculate zonedata for the splits.
+
+        For each zone, the population and workplace totals are added together.
+        Set exactly one of ``wrk_pop_target`` or ``num_splits``:
+
+        - ``wrk_pop_target`` is the desired combined population and workplace
+          count per centroid. Zones at or below the target do not get new
+          cluster centroids; larger zones request
+          ``ceil((population + workplaces) / wrk_pop_target)`` building
+          clusters. This estimates the cluster count but does not guarantee
+          that each resulting zone meets the target.
+        - ``num_splits`` requests that many building clusters (and hence
+          centroids) in every selected zone, regardless of its totals.
+
+        Cluster centers are found from RYHTI building data using floor-area
+        weighted K-means. The method adds those centroids to ``network`` (the
+        first replaces the existing zone centroid), then calls
+        :meth:`recalculate_zonedata` with ``split_areas=True`` to create
+        Voronoi zone geometries and write recalculated zonedata to
+        ``output_path``. The network is modified in place; this method returns
+        ``None``.
+
+        Args:
+            network: Network containing a centroid for each selected zone.
+            zones_to_split: Zone IDs present in the population/workplace data
+                and the ``new_zone_id`` column of the source zone geometries.
+            wrk_pop_target: Desired combined population and workplace count
+                per centroid, used to estimate a cluster count. It does not
+                guarantee that each resulting zone meets the target and is
+                mutually exclusive with ``num_splits``.
+            num_splits: Fixed number of centroids to create per selected zone.
+                Mutually exclusive with ``wrk_pop_target``.
+            use_wild_numbers: Assign added centroid IDs from the wild-number
+                range when true; otherwise allocate from the zone ID.
+            max_iter: Maximum K-means iterations used to locate building
+                clusters.
+            output_path: Directory for the split geometries and recalculated
+                zonedata files.
+            original_zone_id: Source zone identifier column used during
+                recalculation.
+            new_zone_id: Target zone identifier column used to select zones.
+            zone_id_column: Optional additional target ID column to update in
+                generated zone geometries.
+
+        Raises:
+            ValueError: If both or neither split-count options are provided,
+                or if their values are outside the allowed range.
+        """
         if not zones_to_split:
             print("No zones to split.")
             return

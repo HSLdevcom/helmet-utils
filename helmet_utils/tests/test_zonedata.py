@@ -51,6 +51,10 @@ def test_splitter_creates_split_centroids_from_ryhti_clusters(monkeypatch):
     network = EmmeNetwork({1: Node(1, Point(0, 0), 0, 0, 0, "zone-1", is_centroid=1)}, {})
     captured = {}
 
+    def fake_get_clusters(*args, **kwargs):
+        captured["n_clusters"] = args[2]
+        return np.array([[0.0, 0.0], [10.0, 10.0]])
+
     def fake_create_new_centroids_in_zone(zone_id, centroid_geoms, replace_existing=True, use_wild_numbers=True):
         captured["zone_id"] = zone_id
         captured["centroids"] = [(point.x, point.y) for point in centroid_geoms]
@@ -62,28 +66,42 @@ def test_splitter_creates_split_centroids_from_ryhti_clusters(monkeypatch):
 
     network.create_new_centroids_in_zone = fake_create_new_centroids_in_zone
     monkeypatch.setattr(zonedata, "recalculate_zonedata", fake_recalculate_zonedata)
-    monkeypatch.setattr(
-        zonedata_module,
-        "get_ryhti_clusters_within_zone",
-        lambda *args, **kwargs: np.array([[0.0, 0.0], [10.0, 10.0]]),
-    )
+    monkeypatch.setattr(zonedata_module, "get_ryhti_clusters_within_zone", fake_get_clusters)
 
-    zonedata.splitter(
+    zonedata.split_zones_and_recalculate(
         network,
         zones_to_split=[1],
-        wrk_pop_target=None,
-        num_splits=2,
+        wrk_pop_target=10,
+        num_splits=None,
         use_wild_numbers=False,
         output_path="split-output",
     )
 
     assert captured["zone_id"] == 1
+    assert captured["n_clusters"] == 2
     assert len(captured["centroids"]) == 2
     assert captured["replace_existing"] is True
     assert captured["use_wild_numbers"] is False
     assert captured["recalc_kwargs"]["split_areas"] is True
     assert captured["recalc_kwargs"]["network"] is network
     assert captured["recalc_kwargs"]["output_path"] == "split-output"
+
+
+@pytest.mark.parametrize(
+    ("wrk_pop", "target", "expected"),
+    [(20, 20, None), (21, 20, 2), (40, 20, 2), (41, 20, 3)],
+)
+def test_resolve_split_target_uses_combined_count_and_rounds_up(wrk_pop, target, expected):
+    assert ZoneData._resolve_split_target(target, None, wrk_pop) == expected
+
+
+@pytest.mark.parametrize(
+    ("wrk_pop_target", "num_splits"),
+    [(None, None), (10, 2)],
+)
+def test_resolve_split_target_requires_exactly_one_option(wrk_pop_target, num_splits):
+    with pytest.raises(ValueError, match="exactly one"):
+        ZoneData._resolve_split_target(wrk_pop_target, num_splits, wrk_pop=20)
 
 
 def test_recalculate_zonedata_requires_network_for_split_areas():

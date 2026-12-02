@@ -149,6 +149,70 @@ if __name__ == "__main__":
 
 You can set ```recalculate_zonedata(distribute_using_building_data=False)``` if you do not want to use the Ryhti API to distribute data to the split zones, and instead distribute based on CORINE Landcover data. This may be useful when dealing with predicted population data in areas where buildings have not yet been built.
 
+### Automatically splitting zones with a population/workplace target
+
+`ZoneData.split_zones_and_recalculate` can place new centroids in selected zones based on RYHTI
+building locations, then create Voronoi zone geometries and recalculate
+zonedata. It uses floor-area-weighted K-means to locate building clusters, so
+the `prediction` extra (which installs scikit-learn) is required:
+
+```sh
+python -m pip install "helmet_utils[prediction]"
+```
+
+For each selected zone, the splitter adds its population and workplace totals.
+With `wrk_pop_target`, zones at or below the target do not get new cluster
+centroids; larger zones
+`ceil((population + workplaces) / wrk_pop_target)` will be split into new ones. For example,
+with a target of 5,000, a zone with 12,000 residents and workplaces requests
+three clusters. This is a heuristic for choosing the cluster count, not a
+guarantee that every resulting zone meets the target. The splitter fetches
+RYHTI building data for the selected zones, so that data must be available to
+the process.
+
+```python
+from helmet_utils.network import scenario_reader
+from helmet_utils.zonedata import zonedata_reader
+
+zonedata = zonedata_reader.get_helmet_zonedata("2023")
+scenario = scenario_reader.get_emme_scenario("path/to/scenario_directory")
+
+zonedata.split_zones_and_recalculate(
+    network=scenario.network,
+    zones_to_split=[101, 102, 103],
+    wrk_pop_target=5000,
+    num_splits=None,
+    output_path="split_zonedata",
+)
+```
+
+`zones_to_split` contains the current zone IDs used by the zonedata and the
+`new_zone_id` column (default `SIJ2023`). Set `original_zone_id` and
+`new_zone_id` when using custom zone identifier columns. The network is
+modified in place: the first new centroid replaces the existing zone
+centroid, and additional centroids receive new IDs. The method writes split
+zone geometries and recalculated zonedata under `output_path`.
+
+To request the same number of clusters for every selected zone instead of
+using the population/workplace target, set `wrk_pop_target=None` and provide
+`num_splits`:
+
+```python
+zonedata.split_zones_and_recalculate(
+    network=scenario.network,
+    zones_to_split=[101, 102, 103],
+    wrk_pop_target=None,
+    num_splits=4,
+    output_path="split_zonedata",
+)
+```
+
+Exactly one of `wrk_pop_target` and `num_splits` must be set. `use_wild_numbers`
+defaults to `True` and it will use centroid numbers specified as wild in [helmet-docs](https://hsldevcom.github.io/helmet-docs/emme_verkko.html#solmunumerot); set it to `False` to
+allocate new centroid numbers based on zone's ID instead, using free centroid numbers. Review the generated geometries and
+recalculated values before using them.
+
+
 A common issue that may emerge is that a GeoPandas function turns the EmmeNetwork object into a GeoDataFrame object. Please notify of these issues or create a pull request fixing the issue. In the mean time, you can reassign the variable like this:
 
 ```python

@@ -1,3 +1,5 @@
+## Lam data not integrated yet, it has been developed separately and must be integrated to the rest of the package
+
 import webbrowser
 import pandas as pd
 import datetime as dt
@@ -7,6 +9,7 @@ import time
 import requests
 import re
 import numpy as np
+import matplotlib.pyplot as plt
 import io
 
 from shapely.geometry import Point
@@ -357,8 +360,8 @@ class LamData:
         else:
             print("Failed to fetch the stations data")
 
-    def display_fintraffic_lam_locations(self):
-        gdf = self.fintraffic_lam_stations()
+    def display_fintraffic_lam_locations(self, zones=None):
+        gdf = self.fintraffic_lam_stations(zones=zones)
         map = gdf.explore(marker_kwds={'radius': 5})
         map.save('fintraffic_map.html')
         webbrowser.open('fintraffic_map.html')
@@ -527,8 +530,8 @@ class LamData:
 
 
 
-    def fintraffic_lam_to_network(self, network):
-        lam_data = self.fintraffic_lam_stations()
+    def fintraffic_lam_to_network(self, network, zones=None):
+        lam_data = self.fintraffic_lam_stations(zones=zones)
         lam_cols = ['@lam_counts_vrk', '@lam_counts_aht', '@lam_counts_pt', '@lam_counts_iht', '#lam_name', '#lam_source']        
         for lamid, linkpair in self.lam_links.items():
             for i, link in enumerate(linkpair):

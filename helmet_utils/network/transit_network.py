@@ -59,7 +59,7 @@ class TransitNetwork():
                     if draw_stops:
                         self.stops[self.stops['Mod'].isin(['t','p'])].explore(m=map, column='Line', legend_kwds={'caption':'Stops'},  marker_kwds={'radius':5})
 
-                    print("No direction specified, printing both directions. Readability can be improved by specifying line direction [1, 2].")
+                    print('No direction specified, printing both directions. Readability can be improved by specifying line direction [1, 2].')
             elif visualization_type=='hsl-bus':
                 if direction:
                     map = self.transit_lines[(self.transit_lines['Mod'].isin(['b'])) & (self.transit_lines['Direction'] == str(direction))].explore(color='blue')
@@ -72,7 +72,7 @@ class TransitNetwork():
                     if draw_stops:
                         self.stops[self.stops['Mod'].isin(['t','p','b','g','j'])].explore(m=map, column='Line', legend_kwds={'caption':'Stops'},  marker_kwds={'radius':5})
 
-                    print("No direction specified, printing both directions. Readability can be improved by specifying line direction [1, 2].")
+                    print('No direction specified, printing both directions. Readability can be improved by specifying line direction [1, 2].')
 
         map.save('map.html')
         webbrowser.open('map.html')
@@ -128,7 +128,7 @@ class TransitNetwork():
                             +"end extra_attributes\n"
 
         output_path = Path(output_folder) / f"extra_transit_lines_{scen_number}.txt"
-        with open(output_path, 'a') as f:
+        with open(output_path, 'w') as f:
             f.write(definition_string)
             # Use to_string with formatters to ensure proper spacing and alignment
             f.write(to_be_printed.to_string(index=False, header=True, formatters={
@@ -172,7 +172,7 @@ class TransitNetwork():
 
         formatted_df = to_be_printed.map(lambda x: f'{x:g}' if isinstance(x, (int, float)) else x)
         output_path = Path(output_folder) / f"extra_segments_{scen_number}.txt"
-        with open(output_path, 'a') as f:
+        with open(output_path, 'w') as f:
             f.write(definition_string)
             f.write(formatted_df.to_string(index=None))
 
@@ -193,7 +193,7 @@ class TransitNetwork():
 
         formatted_df['jnode'] = formatted_df['jnode'].apply(lambda node: "None" if node=="0" else node)
         output_path = Path(output_folder) / f"netfield_segments_{scen_number}.txt"
-        with open(output_path, 'a') as f:
+        with open(output_path, 'w') as f:
             f.write(definition_string)
             self._to_fwf(formatted_df, f)
 
@@ -233,7 +233,7 @@ class TransitNetwork():
         formatted_df = to_be_printed.map(lambda x: f'{x:g}' if isinstance(x, (int, float)) else x)
 
         output_path = Path(output_folder) / f"extra_segments_{scen_number}.txt"
-        with open(output_path, 'a') as f:
+        with open(output_path, 'w') as f:
             f.write(definition_string)
             f.write(formatted_df.to_string(index=None))
 
@@ -258,7 +258,7 @@ class TransitNetwork():
         definition_string += "end network_fields\n"
 
         output_path = Path(output_folder) / f"netfield_transit_lines_{scen_number}.txt"
-        with open(output_path, 'a') as f:
+        with open(output_path, 'w') as f:
             f.write(definition_string)
             to_be_printed.to_string(f, index=None)
                
@@ -289,7 +289,7 @@ class TransitNetwork():
 
         formatted_df['jnode'] = formatted_df['jnode'].apply(lambda node: "None" if node=="0" else node)
         output_path = Path(output_folder) / f"netfield_segments_{scen_number}.txt"
-        with open(output_path, 'a') as f:
+        with open(output_path, 'w') as f:
             f.write(definition_string)
             self._to_fwf(formatted_df, f)
 

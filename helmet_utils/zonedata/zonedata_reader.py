@@ -1,25 +1,35 @@
 import pandas as pd
 import geopandas as gpd
 from pathlib import Path
-from typing import Tuple
+from typing import Optional, Dict, Tuple
 from .zonedata import ZoneData
 
 class ZoneDataReader:
-    def __init__(self, zonedata_directory: str, zones_filepath: str|None=None, landcover_filepath: str|None=None):
+    def __init__(
+        self,
+        zonedata_directory: str,
+        zones_filepath: str | Path = None,
+        landcover_filepath: str | Path = None,
+    ):
         if not Path(zonedata_directory).exists():
             raise FileNotFoundError(f"Directory {zonedata_directory} does not exist.")
-        if zones_filepath and not Path(zones_filepath).exists():
+        if zones_filepath is not None and not Path(zones_filepath).is_file():
             raise FileNotFoundError(f"File {zones_filepath} does not exist.")
-        elif not zones_filepath:
+        elif zones_filepath is None:
             default_zones = Path(__file__).resolve().parent.parent / 'data' / 'SIJ2023_aluejako.gpkg'
+            if not default_zones.is_file():
+                raise FileNotFoundError(f"Bundled zone file is missing: {default_zones}")
             self.zones = gpd.read_file(default_zones)
         else:
             self.zones = gpd.read_file(zones_filepath)
+            self.zones['geometry'] = self.zones['geometry'].make_valid()
 
-        if landcover_filepath and not Path(landcover_filepath).exists():
+        if landcover_filepath is not None and not Path(landcover_filepath).is_file():
             raise FileNotFoundError(f"File {landcover_filepath} does not exist.")
-        elif not landcover_filepath:
+        elif landcover_filepath is None:
             self.landcover_file = Path(__file__).resolve().parent.parent / 'data' / 'landcover.tif'
+            if not self.landcover_file.is_file():
+                raise FileNotFoundError(f"Bundled landcover raster is missing: {self.landcover_file}")
         else:
             self.landcover_file = landcover_filepath
         
@@ -55,11 +65,11 @@ class ZoneDataReader:
 
         return ZoneData(self.lnd, self.pop, self.wrk, self.edu, self.bks, self.prk, self.car, self.cco, self.ext, self.pnr, self.tco, self.trk, self.zones, self.landcover_file, file_dict)
     
-    def _extract_df_from_zonedata(self, directory: str, pattern: str) -> Tuple[pd.DataFrame|dict|None, str|None]:
+    def _extract_df_from_zonedata(self, directory: str, pattern: str) -> Tuple[pd.DataFrame, Optional[str]]:
         file = next(Path(directory).glob(pattern), None)
         if file:
             if pattern == '*.cco':
-                 return pd.read_csv(file, sep="\s+", comment="#"), str(file)
+                 return pd.read_csv(file, sep=r"\s+", comment="#"), str(file)
             if pattern == '*.trk':
                 trk_data = {}
                 with open(file, 'r') as f:
@@ -79,15 +89,19 @@ class ZoneDataReader:
 
                 return trk_data, str(file)
             if pattern == '*.tco':
-                return pd.read_csv(file, sep="\s+", comment="#", index_col=0, keep_default_na=False, na_values=[]), str(file)
+                return pd.read_csv(file, sep=r"\s+", comment="#", index_col=0, keep_default_na=False, na_values=[]), str(file)
             else:
-                return pd.read_csv(file, sep="\s+", comment="#", index_col=0), str(file)
-        elif pattern == "*.car" or pattern == "*.bks":
-            print(f"No {pattern} file found, skipping {pattern} data")
+                return pd.read_csv(file, sep=r"\s+", comment="#", index_col=0), str(file)
+        elif pattern == '*.car' or pattern == '*.bks' or pattern == '*.pnr':
+            print(f'No {pattern} file found, skipping data')
             return None, None
         else:
             raise FileNotFoundError(f"No file matching pattern {pattern} found in {directory}")    
 
-def get_helmet_zonedata(zonedata_directory: str, zones_filepath: str|None=None, landcover_filepath: str|None=None) -> ZoneData:
+def get_helmet_zonedata(
+    zonedata_directory: str,
+    zones_filepath: str | Path = None,
+    landcover_filepath: str | Path = None,
+) -> ZoneData:
     zondedata_reader = ZoneDataReader(zonedata_directory, zones_filepath=zones_filepath, landcover_filepath=landcover_filepath)
     return zondedata_reader.zonedata()

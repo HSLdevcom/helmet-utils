@@ -1,0 +1,8 @@
+	car_density
+helsinki_cbd	0.22109
+helsinki_other	0.17914
+espoo_vant_kau	0.32117
+surround_train	0.50283
+surround_other	0.00000
+peripheral	0.54600
+all	0.30094

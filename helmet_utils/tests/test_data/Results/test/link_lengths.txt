@@ -1,0 +1,9 @@
+	length
+walkway	72.62915
+motorway	110.72410
+multi-lane	29.45175
+single-lane	28.71624
+connector	17.62561
+tram	15.43730
+metro	0.00000
+train	48.00140

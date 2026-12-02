@@ -1,0 +1,1468 @@
+2026-09-21 08:45:19 [WARNING] Zone number(s) [np.int64(8)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.int64(8)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.int64(8)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.int64(8)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.int64(8)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [INFO] Checking base inputdata...
+2026-09-21 08:45:20 [INFO] Checking base inputdata...
+2026-09-21 08:45:20 [INFO] Checking base inputdata...
+2026-09-21 08:45:20 [INFO] Reading matrices from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Results\test\Matrices
+2026-09-21 08:45:20 [INFO] Reading matrices from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Results\test\Matrices
+2026-09-21 08:45:20 [INFO] Reading matrices from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Results\test\Matrices
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [INFO] Checking input data and network(s) for scenario(s)...
+2026-09-21 08:45:20 [INFO] Checking input data and network(s) for scenario(s)...
+2026-09-21 08:45:20 [INFO] Checking input data and network(s) for scenario(s)...
+2026-09-21 08:45:20 [INFO] Checking input data for the 1st scenario #test ...
+2026-09-21 08:45:20 [INFO] Checking input data for the 1st scenario #test ...
+2026-09-21 08:45:20 [INFO] Checking input data for the 1st scenario #test ...
+2026-09-21 08:45:20 [INFO] Successfully validated all input files and networks.
+2026-09-21 08:45:20 [INFO] Successfully validated all input files and networks.
+2026-09-21 08:45:20 [INFO] Successfully validated all input files and networks.
+2026-09-21 08:45:20 [INFO] Reading matrices from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Results\test\Matrices
+2026-09-21 08:45:20 [INFO] Reading matrices from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Results\test\Matrices
+2026-09-21 08:45:20 [INFO] Reading matrices from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Results\test\Matrices
+2026-09-21 08:45:20 [INFO] Reading matrices from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Results\test\Matrices
+2026-09-21 08:45:20 [INFO] Creating synthetic population
+2026-09-21 08:45:20 [INFO] Creating synthetic population
+2026-09-21 08:45:20 [INFO] Creating synthetic population
+2026-09-21 08:45:20 [INFO] Creating synthetic population
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [INFO] Calculating transit cost
+2026-09-21 08:45:20 [INFO] Calculating transit cost
+2026-09-21 08:45:20 [INFO] Calculating transit cost
+2026-09-21 08:45:20 [INFO] Calculating transit cost
+2026-09-21 08:45:20 [INFO] Using aggregated transit cost data transit_cost_peripheral.txt
+2026-09-21 08:45:20 [INFO] Using aggregated transit cost data transit_cost_peripheral.txt
+2026-09-21 08:45:20 [INFO] Using aggregated transit cost data transit_cost_peripheral.txt
+2026-09-21 08:45:20 [INFO] Using aggregated transit cost data transit_cost_peripheral.txt
+2026-09-21 08:45:20 [INFO] Assigning base demand for period aht...
+2026-09-21 08:45:20 [INFO] Assigning base demand for period aht...
+2026-09-21 08:45:20 [INFO] Assigning base demand for period aht...
+2026-09-21 08:45:20 [INFO] Assigning base demand for period aht...
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:20 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:21 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:21 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:21 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:21 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:21 [INFO] Assigning base demand for period pt...
+2026-09-21 08:45:21 [INFO] Assigning base demand for period pt...
+2026-09-21 08:45:21 [INFO] Assigning base demand for period pt...
+2026-09-21 08:45:21 [INFO] Assigning base demand for period pt...
+2026-09-21 08:45:21 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:21 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:21 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:21 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:21 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:21 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:21 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:21 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:21 [INFO] Assigning base demand for period iht...
+2026-09-21 08:45:21 [INFO] Assigning base demand for period iht...
+2026-09-21 08:45:21 [INFO] Assigning base demand for period iht...
+2026-09-21 08:45:21 [INFO] Assigning base demand for period iht...
+2026-09-21 08:45:21 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:21 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:21 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:21 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:21 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:21 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:21 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:21 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:21 [INFO] Demand calculation started...
+2026-09-21 08:45:21 [INFO] Demand calculation started...
+2026-09-21 08:45:21 [INFO] Demand calculation started...
+2026-09-21 08:45:21 [INFO] Demand calculation started...
+2026-09-21 08:45:21 [INFO] Assigning mode and destination for 3582 agents (100 % of total population)
+2026-09-21 08:45:21 [INFO] Assigning mode and destination for 3582 agents (100 % of total population)
+2026-09-21 08:45:21 [INFO] Assigning mode and destination for 3582 agents (100 % of total population)
+2026-09-21 08:45:21 [INFO] Assigning mode and destination for 3582 agents (100 % of total population)
+2026-09-21 08:45:21 [INFO] Primary destinations assigned
+2026-09-21 08:45:21 [INFO] Primary destinations assigned
+2026-09-21 08:45:21 [INFO] Primary destinations assigned
+2026-09-21 08:45:21 [INFO] Primary destinations assigned
+2026-09-21 08:45:21 [INFO] Matrix contains 6.0 park and ride tours
+2026-09-21 08:45:21 [INFO] Matrix contains 6.0 park and ride tours
+2026-09-21 08:45:21 [INFO] Matrix contains 6.0 park and ride tours
+2026-09-21 08:45:21 [INFO] Matrix contains 6.0 park and ride tours
+2026-09-21 08:45:21 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:21 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:21 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:21 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:21 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:21 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:21 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:21 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:21 [INFO] Demand calculation completed
+2026-09-21 08:45:21 [INFO] Demand calculation completed
+2026-09-21 08:45:21 [INFO] Demand calculation completed
+2026-09-21 08:45:21 [INFO] Demand calculation completed
+2026-09-21 08:45:21 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:21 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:21 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:21 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:21 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:21 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:21 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:21 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:21 [INFO] Demand matrices saved
+2026-09-21 08:45:21 [INFO] Demand matrices saved
+2026-09-21 08:45:21 [INFO] Demand matrices saved
+2026-09-21 08:45:21 [INFO] Demand matrices saved
+2026-09-21 08:45:21 [INFO] Assigning period aht
+2026-09-21 08:45:21 [INFO] Assigning period aht
+2026-09-21 08:45:21 [INFO] Assigning period aht
+2026-09-21 08:45:21 [INFO] Assigning period aht
+2026-09-21 08:45:21 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:21 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:21 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:21 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:21 [INFO] Assigning period pt
+2026-09-21 08:45:21 [INFO] Assigning period pt
+2026-09-21 08:45:21 [INFO] Assigning period pt
+2026-09-21 08:45:21 [INFO] Assigning period pt
+2026-09-21 08:45:22 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:22 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:22 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:22 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:22 [INFO] Assigning period iht
+2026-09-21 08:45:22 [INFO] Assigning period iht
+2026-09-21 08:45:22 [INFO] Assigning period iht
+2026-09-21 08:45:22 [INFO] Assigning period iht
+2026-09-21 08:45:22 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:22 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:22 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:22 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:22 [INFO] Demand calculation started...
+2026-09-21 08:45:22 [INFO] Demand calculation started...
+2026-09-21 08:45:22 [INFO] Demand calculation started...
+2026-09-21 08:45:22 [INFO] Demand calculation started...
+2026-09-21 08:45:22 [INFO] Assigning mode and destination for 3582 agents (100 % of total population)
+2026-09-21 08:45:22 [INFO] Assigning mode and destination for 3582 agents (100 % of total population)
+2026-09-21 08:45:22 [INFO] Assigning mode and destination for 3582 agents (100 % of total population)
+2026-09-21 08:45:22 [INFO] Assigning mode and destination for 3582 agents (100 % of total population)
+2026-09-21 08:45:22 [INFO] Primary destinations assigned
+2026-09-21 08:45:22 [INFO] Primary destinations assigned
+2026-09-21 08:45:22 [INFO] Primary destinations assigned
+2026-09-21 08:45:22 [INFO] Primary destinations assigned
+2026-09-21 08:45:22 [INFO] Matrix contains 6.0 park and ride tours
+2026-09-21 08:45:22 [INFO] Matrix contains 6.0 park and ride tours
+2026-09-21 08:45:22 [INFO] Matrix contains 6.0 park and ride tours
+2026-09-21 08:45:22 [INFO] Matrix contains 6.0 park and ride tours
+2026-09-21 08:45:22 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:22 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:22 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:22 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:22 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:22 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:22 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:22 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:22 [INFO] Demand calculation completed
+2026-09-21 08:45:22 [INFO] Demand calculation completed
+2026-09-21 08:45:22 [INFO] Demand calculation completed
+2026-09-21 08:45:22 [INFO] Demand calculation completed
+2026-09-21 08:45:22 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:22 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:22 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:22 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:22 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:22 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:22 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:22 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:22 [INFO] Demand matrices saved
+2026-09-21 08:45:22 [INFO] Demand matrices saved
+2026-09-21 08:45:22 [INFO] Demand matrices saved
+2026-09-21 08:45:22 [INFO] Demand matrices saved
+2026-09-21 08:45:22 [INFO] Assigning period aht
+2026-09-21 08:45:22 [INFO] Assigning period aht
+2026-09-21 08:45:22 [INFO] Assigning period aht
+2026-09-21 08:45:22 [INFO] Assigning period aht
+2026-09-21 08:45:22 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:22 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:22 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:22 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:22 [INFO] Assigning period pt
+2026-09-21 08:45:22 [INFO] Assigning period pt
+2026-09-21 08:45:22 [INFO] Assigning period pt
+2026-09-21 08:45:22 [INFO] Assigning period pt
+2026-09-21 08:45:22 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:22 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:22 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:22 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:22 [INFO] Assigning period iht
+2026-09-21 08:45:22 [INFO] Assigning period iht
+2026-09-21 08:45:22 [INFO] Assigning period iht
+2026-09-21 08:45:22 [INFO] Assigning period iht
+2026-09-21 08:45:22 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:22 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:22 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:22 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:22 [DEBUG] Loaded listener AccessibilityResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\accessibility_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AccessibilityResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\accessibility_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AccessibilityResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\accessibility_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AccessibilityResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\accessibility_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AccessibilityResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\accessibility_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AgentModelResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\agent_model_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AgentModelResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\agent_model_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AgentModelResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\agent_model_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AgentModelResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\agent_model_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AgentModelResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\agent_model_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AggregatedDemandResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\aggregated_demand_result.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AggregatedDemandResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\aggregated_demand_result.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AggregatedDemandResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\aggregated_demand_result.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AggregatedDemandResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\aggregated_demand_result.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AggregatedDemandResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\aggregated_demand_result.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AttractionResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\attraction_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AttractionResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\attraction_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AttractionResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\attraction_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AttractionResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\attraction_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener AttractionResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\attraction_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener CarDensityResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\car_density_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener CarDensityResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\car_density_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener CarDensityResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\car_density_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener CarDensityResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\car_density_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener CarDensityResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\car_density_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener CarUseResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\car_use_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener CarUseResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\car_use_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener CarUseResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\car_use_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener CarUseResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\car_use_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener CarUseResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\car_use_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener DemandAnalysis from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\demand_analysis.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener DemandAnalysis from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\demand_analysis.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener DemandAnalysis from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\demand_analysis.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener DemandAnalysis from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\demand_analysis.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener DemandAnalysis from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\demand_analysis.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener DemandConvergenceResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\demand_convergence_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener DemandConvergenceResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\demand_convergence_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener DemandConvergenceResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\demand_convergence_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener DemandConvergenceResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\demand_convergence_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener DemandConvergenceResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\demand_convergence_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener EventLog from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\event_log.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener EventLog from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\event_log.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener EventLog from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\event_log.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener EventLog from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\event_log.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener EventLog from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\event_log.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener GarbageGenerationResult from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\garbage_generation_result.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener GarbageGenerationResult from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\garbage_generation_result.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener GarbageGenerationResult from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\garbage_generation_result.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener GarbageGenerationResult from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\garbage_generation_result.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener GarbageGenerationResult from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\garbage_generation_result.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener GenerationResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\generation_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener GenerationResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\generation_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener GenerationResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\generation_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener GenerationResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\generation_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener GenerationResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\generation_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener ImpedanceRatioResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\impedance_ratio_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener ImpedanceRatioResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\impedance_ratio_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener ImpedanceRatioResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\impedance_ratio_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener ImpedanceRatioResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\impedance_ratio_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener ImpedanceRatioResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\impedance_ratio_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener LinkLengthResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\link_lengths_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener LinkLengthResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\link_lengths_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener LinkLengthResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\link_lengths_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener LinkLengthResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\link_lengths_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener LinkLengthResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\link_lengths_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener MatrixPrinting from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\matrix_printing.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener MatrixPrinting from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\matrix_printing.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener MatrixPrinting from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\matrix_printing.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener MatrixPrinting from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\matrix_printing.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener MatrixPrinting from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\matrix_printing.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener ModeShareResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\mode_share_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener ModeShareResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\mode_share_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener ModeShareResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\mode_share_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener ModeShareResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\mode_share_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener ModeShareResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\mode_share_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener NoiseAreasResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\noise_areas_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener NoiseAreasResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\noise_areas_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener NoiseAreasResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\noise_areas_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener NoiseAreasResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\noise_areas_results.py
+2026-09-21 08:45:22 [DEBUG] Loaded listener NoiseAreasResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\noise_areas_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener OriginsDemand from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\origins_demand.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener OriginsDemand from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\origins_demand.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener OriginsDemand from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\origins_demand.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener OriginsDemand from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\origins_demand.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener OriginsDemand from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\origins_demand.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener OwnZoneDemandResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\own_zone_demand_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener OwnZoneDemandResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\own_zone_demand_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener OwnZoneDemandResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\own_zone_demand_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener OwnZoneDemandResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\own_zone_demand_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener OwnZoneDemandResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\own_zone_demand_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ParkingTimeResult from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\parking_time_result.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ParkingTimeResult from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\parking_time_result.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ParkingTimeResult from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\parking_time_result.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ParkingTimeResult from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\parking_time_result.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ParkingTimeResult from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\parking_time_result.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ParkAndRideFacilitiesResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\pnr_facilities_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ParkAndRideFacilitiesResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\pnr_facilities_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ParkAndRideFacilitiesResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\pnr_facilities_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ParkAndRideFacilitiesResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\pnr_facilities_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ParkAndRideFacilitiesResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\pnr_facilities_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ResultSummary from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\results_summary.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ResultSummary from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\results_summary.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ResultSummary from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\results_summary.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ResultSummary from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\results_summary.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener ResultSummary from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\results_summary.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TourCombinationsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\tour_combination_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TourCombinationsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\tour_combination_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TourCombinationsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\tour_combination_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TourCombinationsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\tour_combination_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TourCombinationsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\tour_combination_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TourLengthsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\tour_lengths.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TourLengthsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\tour_lengths.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TourLengthsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\tour_lengths.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TourLengthsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\tour_lengths.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TourLengthsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\tour_lengths.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitKmsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_kms_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitKmsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_kms_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitKmsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_kms_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitKmsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_kms_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitKmsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_kms_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitStationsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_stations_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitStationsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_stations_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitStationsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_stations_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitStationsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_stations_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TransitStationsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\transit_stations_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TripsAreasResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\trips_areas_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TripsAreasResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\trips_areas_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TripsAreasResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\trips_areas_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TripsAreasResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\trips_areas_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener TripsAreasResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\trips_areas_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener VehicleKmsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\vehicle_kms_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener VehicleKmsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\vehicle_kms_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener VehicleKmsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\vehicle_kms_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener VehicleKmsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\vehicle_kms_results.py
+2026-09-21 08:45:23 [DEBUG] Loaded listener VehicleKmsResults from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results\vehicle_kms_results.py
+2026-09-21 08:45:23 [INFO] Loaded 28 listeners from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results. Turn on debug logging for more details.
+2026-09-21 08:45:23 [INFO] Loaded 28 listeners from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results. Turn on debug logging for more details.
+2026-09-21 08:45:23 [INFO] Loaded 28 listeners from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results. Turn on debug logging for more details.
+2026-09-21 08:45:23 [INFO] Loaded 28 listeners from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results. Turn on debug logging for more details.
+2026-09-21 08:45:23 [INFO] Loaded 28 listeners from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\events\results. Turn on debug logging for more details.
+2026-09-21 08:45:23 [INFO] Reading matrices from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Results\test\Matrices
+2026-09-21 08:45:23 [INFO] Reading matrices from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Results\test\Matrices
+2026-09-21 08:45:23 [INFO] Reading matrices from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Results\test\Matrices
+2026-09-21 08:45:23 [INFO] Reading matrices from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Results\test\Matrices
+2026-09-21 08:45:23 [INFO] Reading matrices from C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Results\test\Matrices
+2026-09-21 08:45:23 [DEBUG] EVENT: Model system initialized
+2026-09-21 08:45:23 [DEBUG] EVENT: Model system initialized
+2026-09-21 08:45:23 [DEBUG] EVENT: Model system initialized
+2026-09-21 08:45:23 [DEBUG] EVENT: Model system initialized
+2026-09-21 08:45:23 [DEBUG] EVENT: Model system initialized
+2026-09-21 08:45:23 [DEBUG] EVENT: Parking time calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Parking time calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Parking time calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Parking time calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Parking time calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Parking time calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Parking time calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Parking time calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Parking time calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Parking time calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Zone data loaded
+2026-09-21 08:45:23 [DEBUG] EVENT: Zone data loaded
+2026-09-21 08:45:23 [DEBUG] EVENT: Zone data loaded
+2026-09-21 08:45:23 [DEBUG] EVENT: Zone data loaded
+2026-09-21 08:45:23 [DEBUG] EVENT: Zone data loaded
+2026-09-21 08:45:23 [DEBUG] EVENT: On garbage trips generated
+2026-09-21 08:45:23 [DEBUG] EVENT: On garbage trips generated
+2026-09-21 08:45:23 [DEBUG] EVENT: On garbage trips generated
+2026-09-21 08:45:23 [DEBUG] EVENT: On garbage trips generated
+2026-09-21 08:45:23 [DEBUG] EVENT: On garbage trips generated
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [INFO] Calculating transit cost
+2026-09-21 08:45:23 [INFO] Calculating transit cost
+2026-09-21 08:45:23 [INFO] Calculating transit cost
+2026-09-21 08:45:23 [INFO] Calculating transit cost
+2026-09-21 08:45:23 [INFO] Calculating transit cost
+2026-09-21 08:45:23 [INFO] Using aggregated transit cost data transit_cost_peripheral.txt
+2026-09-21 08:45:23 [INFO] Using aggregated transit cost data transit_cost_peripheral.txt
+2026-09-21 08:45:23 [INFO] Using aggregated transit cost data transit_cost_peripheral.txt
+2026-09-21 08:45:23 [INFO] Using aggregated transit cost data transit_cost_peripheral.txt
+2026-09-21 08:45:23 [INFO] Using aggregated transit cost data transit_cost_peripheral.txt
+2026-09-21 08:45:23 [INFO] Assigning base demand for period aht...
+2026-09-21 08:45:23 [INFO] Assigning base demand for period aht...
+2026-09-21 08:45:23 [INFO] Assigning base demand for period aht...
+2026-09-21 08:45:23 [INFO] Assigning base demand for period aht...
+2026-09-21 08:45:23 [INFO] Assigning base demand for period aht...
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_aht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:23 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:23 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:23 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:23 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:23 [INFO] Assigning base demand for period pt...
+2026-09-21 08:45:23 [INFO] Assigning base demand for period pt...
+2026-09-21 08:45:23 [INFO] Assigning base demand for period pt...
+2026-09-21 08:45:23 [INFO] Assigning base demand for period pt...
+2026-09-21 08:45:23 [INFO] Assigning base demand for period pt...
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_pt.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:23 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:23 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:23 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:23 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:23 [INFO] Assigning base demand for period iht...
+2026-09-21 08:45:23 [INFO] Assigning base demand for period iht...
+2026-09-21 08:45:23 [INFO] Assigning base demand for period iht...
+2026-09-21 08:45:23 [INFO] Assigning base demand for period iht...
+2026-09-21 08:45:23 [INFO] Assigning base demand for period iht...
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [WARNING] Zone number(s) [np.uint32(35039)] missing from file C:\Users\hiitosa\Documents\Helmet-model-system\helmet-model-system\Scripts\tests\integration\..\test_data\Base_input_data\base_matrices\demand_iht.omx, adding zero row(s) and column(s)
+2026-09-21 08:45:23 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:23 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:23 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:23 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:23 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:23 [DEBUG] EVENT: Base demand assigned
+2026-09-21 08:45:23 [DEBUG] EVENT: Base demand assigned
+2026-09-21 08:45:23 [DEBUG] EVENT: Base demand assigned
+2026-09-21 08:45:23 [DEBUG] EVENT: Base demand assigned
+2026-09-21 08:45:23 [DEBUG] EVENT: Base demand assigned
+2026-09-21 08:45:23 [DEBUG] EVENT: Iteration started
+2026-09-21 08:45:23 [DEBUG] EVENT: Iteration started
+2026-09-21 08:45:23 [DEBUG] EVENT: Iteration started
+2026-09-21 08:45:23 [DEBUG] EVENT: Iteration started
+2026-09-21 08:45:23 [DEBUG] EVENT: Iteration started
+2026-09-21 08:45:23 [DEBUG] EVENT: Car density updated
+2026-09-21 08:45:23 [DEBUG] EVENT: Car density updated
+2026-09-21 08:45:23 [DEBUG] EVENT: Car density updated
+2026-09-21 08:45:23 [DEBUG] EVENT: Car density updated
+2026-09-21 08:45:23 [DEBUG] EVENT: Car density updated
+2026-09-21 08:45:23 [INFO] Demand calculation started...
+2026-09-21 08:45:23 [INFO] Demand calculation started...
+2026-09-21 08:45:23 [INFO] Demand calculation started...
+2026-09-21 08:45:23 [INFO] Demand calculation started...
+2026-09-21 08:45:23 [INFO] Demand calculation started...
+2026-09-21 08:45:23 [DEBUG] EVENT: Population segments created
+2026-09-21 08:45:23 [DEBUG] EVENT: Population segments created
+2026-09-21 08:45:23 [DEBUG] EVENT: Population segments created
+2026-09-21 08:45:23 [DEBUG] EVENT: Population segments created
+2026-09-21 08:45:23 [DEBUG] EVENT: Population segments created
+2026-09-21 08:45:23 [DEBUG] EVENT: Demand model tours generated
+2026-09-21 08:45:23 [DEBUG] EVENT: Demand model tours generated
+2026-09-21 08:45:23 [DEBUG] EVENT: Demand model tours generated
+2026-09-21 08:45:23 [DEBUG] EVENT: Demand model tours generated
+2026-09-21 08:45:23 [DEBUG] EVENT: Demand model tours generated
+2026-09-21 08:45:23 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:23 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:24 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:24 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:24 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:24 [DEBUG] Park and ride crowding penalty iteration 1 modified 0 facilities.
+2026-09-21 08:45:24 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:24 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:24 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:24 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:24 [DEBUG] Park and ride demand calculation completed.
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Purpose demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: Internal demand added
+2026-09-21 08:45:24 [DEBUG] EVENT: Internal demand added
+2026-09-21 08:45:24 [DEBUG] EVENT: Internal demand added
+2026-09-21 08:45:24 [DEBUG] EVENT: Internal demand added
+2026-09-21 08:45:24 [DEBUG] EVENT: Internal demand added
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:24 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:24 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:24 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:24 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:24 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:24 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:24 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:24 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:24 [WARNING] (2, 13) car_leisure matrix not matching 28 demand shares. Resorted to backup demand shares.
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: External demand calculated
+2026-09-21 08:45:24 [INFO] Demand matrices saved
+2026-09-21 08:45:24 [INFO] Demand matrices saved
+2026-09-21 08:45:24 [INFO] Demand matrices saved
+2026-09-21 08:45:24 [INFO] Demand matrices saved
+2026-09-21 08:45:24 [INFO] Demand matrices saved
+2026-09-21 08:45:24 [DEBUG] EVENT: On demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: On demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: On demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: On demand calculated
+2026-09-21 08:45:24 [DEBUG] EVENT: On demand calculated
+2026-09-21 08:45:25 [INFO] Assigning period aht
+2026-09-21 08:45:25 [INFO] Assigning period aht
+2026-09-21 08:45:25 [INFO] Assigning period aht
+2026-09-21 08:45:25 [INFO] Assigning period aht
+2026-09-21 08:45:25 [INFO] Assigning period aht
+2026-09-21 08:45:25 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:25 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:25 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:25 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:25 [INFO] Saved demand matrices for aht
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [INFO] Assigning period pt
+2026-09-21 08:45:25 [INFO] Assigning period pt
+2026-09-21 08:45:25 [INFO] Assigning period pt
+2026-09-21 08:45:25 [INFO] Assigning period pt
+2026-09-21 08:45:25 [INFO] Assigning period pt
+2026-09-21 08:45:25 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:25 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:25 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:25 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:25 [INFO] Saved demand matrices for pt
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [INFO] Assigning period iht
+2026-09-21 08:45:25 [INFO] Assigning period iht
+2026-09-21 08:45:25 [INFO] Assigning period iht
+2026-09-21 08:45:25 [INFO] Assigning period iht
+2026-09-21 08:45:25 [INFO] Assigning period iht
+2026-09-21 08:45:25 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:25 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:25 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:25 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:25 [INFO] Saved demand matrices for iht
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On time period assigned
+2026-09-21 08:45:25 [DEBUG] EVENT: On iteration complete
+2026-09-21 08:45:25 [DEBUG] EVENT: On iteration complete
+2026-09-21 08:45:25 [DEBUG] EVENT: On iteration complete
+2026-09-21 08:45:25 [DEBUG] EVENT: On iteration complete
+2026-09-21 08:45:25 [DEBUG] EVENT: On iteration complete
+2026-09-21 08:45:25 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:25 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:25 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:25 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:25 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:25 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:25 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:25 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:25 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:25 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:25 [ERROR] h is not AUTO mode
+2026-09-21 08:45:25 [ERROR] h is not AUTO mode
+2026-09-21 08:45:25 [ERROR] h is not AUTO mode
+2026-09-21 08:45:25 [ERROR] h is not AUTO mode
+2026-09-21 08:45:25 [ERROR] h is not AUTO mode
+2026-09-21 08:45:25 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:25 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:25 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:25 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:25 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:25 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:25 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:25 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:25 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:25 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [ERROR] Link type 1 for link 800900-800901. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:26 [ERROR] Link type 1 for link 800900-800901. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:26 [ERROR] Link type 1 for link 800900-800901. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:26 [ERROR] Link type 1 for link 800900-800901. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:26 [ERROR] Link type 1 for link 800900-800901. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [ERROR] No modes defined for link 800900-800901. At minimum mode h and one more mode needs to be defined for the simulation to work
+2026-09-21 08:45:26 [ERROR] No modes defined for link 800900-800901. At minimum mode h and one more mode needs to be defined for the simulation to work
+2026-09-21 08:45:26 [ERROR] No modes defined for link 800900-800901. At minimum mode h and one more mode needs to be defined for the simulation to work
+2026-09-21 08:45:26 [ERROR] No modes defined for link 800900-800901. At minimum mode h and one more mode needs to be defined for the simulation to work
+2026-09-21 08:45:26 [ERROR] No modes defined for link 800900-800901. At minimum mode h and one more mode needs to be defined for the simulation to work
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [ERROR] Only h mode defined for link 800900-800901. At minimum mode h and one more mode needs to be defined for the simulation to work
+2026-09-21 08:45:26 [ERROR] Only h mode defined for link 800900-800901. At minimum mode h and one more mode needs to be defined for the simulation to work
+2026-09-21 08:45:26 [ERROR] Only h mode defined for link 800900-800901. At minimum mode h and one more mode needs to be defined for the simulation to work
+2026-09-21 08:45:26 [ERROR] Only h mode defined for link 800900-800901. At minimum mode h and one more mode needs to be defined for the simulation to work
+2026-09-21 08:45:26 [ERROR] Only h mode defined for link 800900-800901. At minimum mode h and one more mode needs to be defined for the simulation to work
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [ERROR] Link id 800900-800901 type must not be 100, please refer to the helmet-docs manual
+2026-09-21 08:45:26 [ERROR] Link id 800900-800901 type must not be 100, please refer to the helmet-docs manual
+2026-09-21 08:45:26 [ERROR] Link id 800900-800901 type must not be 100, please refer to the helmet-docs manual
+2026-09-21 08:45:26 [ERROR] Link id 800900-800901 type must not be 100, please refer to the helmet-docs manual
+2026-09-21 08:45:26 [ERROR] Link id 800900-800901 type must not be 100, please refer to the helmet-docs manual
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [ERROR] Link id 800900-800901 type must not be greater than 699, please refer to the helmet-docs manual
+2026-09-21 08:45:26 [ERROR] Link id 800900-800901 type must not be greater than 699, please refer to the helmet-docs manual
+2026-09-21 08:45:26 [ERROR] Link id 800900-800901 type must not be greater than 699, please refer to the helmet-docs manual
+2026-09-21 08:45:26 [ERROR] Link id 800900-800901 type must not be greater than 699, please refer to the helmet-docs manual
+2026-09-21 08:45:26 [ERROR] Link id 800900-800901 type must not be greater than 699, please refer to the helmet-docs manual
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [ERROR] Link type for link 800900-800901 with type 613 and modes frozenset({<assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267810>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267490>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C265B10>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267710>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267790>}) is invalid
+2026-09-21 08:45:26 [ERROR] Link type for link 800900-800901 with type 613 and modes frozenset({<assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267810>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267490>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C265B10>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267710>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267790>}) is invalid
+2026-09-21 08:45:26 [ERROR] Link type for link 800900-800901 with type 613 and modes frozenset({<assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267810>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267490>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C265B10>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267710>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267790>}) is invalid
+2026-09-21 08:45:26 [ERROR] Link type for link 800900-800901 with type 613 and modes frozenset({<assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267810>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267490>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C265B10>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267710>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267790>}) is invalid
+2026-09-21 08:45:26 [ERROR] Link type for link 800900-800901 with type 613 and modes frozenset({<assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267810>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267490>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C265B10>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267710>, <assignment.emme_bindings.mock_project.Mode object at 0x0000019B2C267790>}) is invalid
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [ERROR] Centroids ['800900', '800901'] are not accessible by pedestrians, cyclists and/or passenger cars.
+2026-09-21 08:45:26 [ERROR] Centroids ['800900', '800901'] are not accessible by pedestrians, cyclists and/or passenger cars.
+2026-09-21 08:45:26 [ERROR] Centroids ['800900', '800901'] are not accessible by pedestrians, cyclists and/or passenger cars.
+2026-09-21 08:45:26 [ERROR] Centroids ['800900', '800901'] are not accessible by pedestrians, cyclists and/or passenger cars.
+2026-09-21 08:45:26 [ERROR] Centroids ['800900', '800901'] are not accessible by pedestrians, cyclists and/or passenger cars.
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 is a connector and must be one of the connector link types: (84, 85, 86, 87, 88, 98, 99)
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 is a connector and must be one of the connector link types: (84, 85, 86, 87, 88, 98, 99)
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 is a connector and must be one of the connector link types: (84, 85, 86, 87, 88, 98, 99)
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 is a connector and must be one of the connector link types: (84, 85, 86, 87, 88, 98, 99)
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 is a connector and must be one of the connector link types: (84, 85, 86, 87, 88, 98, 99)
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 is leading directly from centroid node 800900 to centroid node 800901. This is not allowed.
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 is leading directly from centroid node 800900 to centroid node 800901. This is not allowed.
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 is leading directly from centroid node 800900 to centroid node 800901. This is not allowed.
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 is leading directly from centroid node 800900 to centroid node 800901. This is not allowed.
+2026-09-21 08:45:26 [ERROR] Link 800900-800901 is leading directly from centroid node 800900 to centroid node 800901. This is not allowed.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period aht on link 800900-800901
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period aht on link 800900-800901
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period aht on link 800900-800901
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period aht on link 800900-800901
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period aht on link 800900-800901
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period pt on link 800900-800901
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period pt on link 800900-800901
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period pt on link 800900-800901
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period pt on link 800900-800901
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period pt on link 800900-800901
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period iht on link 800900-800901
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period iht on link 800900-800901
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period iht on link 800900-800901
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period iht on link 800900-800901
+2026-09-21 08:45:26 [ERROR] Speed is zero for time period iht on link 800900-800901
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:26 [WARNING] Node number(s) 800901, 800900 not consistent with official HSL network.
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [ERROR] Segment id 3002A3-802118-802119 must not have zero speed if the next segment has boarding/alighting allowed
+2026-09-21 08:45:27 [ERROR] Segment id 3002A3-802118-802119 must not have zero speed if the next segment has boarding/alighting allowed
+2026-09-21 08:45:27 [ERROR] Segment id 3002A3-802118-802119 must not have zero speed if the next segment has boarding/alighting allowed
+2026-09-21 08:45:27 [ERROR] Segment id 3002A3-802118-802119 must not have zero speed if the next segment has boarding/alighting allowed
+2026-09-21 08:45:27 [ERROR] Segment id 3002A3-802118-802119 must not have zero speed if the next segment has boarding/alighting allowed
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [ERROR] Link 802118-802119 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802118-802119 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802118-802119 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802118-802119 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802118-802119 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802118-802119. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802118-802119. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802118-802119. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802118-802119. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802118-802119. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link 802119-802120 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802119-802120 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802119-802120 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802119-802120 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802119-802120 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802119-802120. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802119-802120. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802119-802120. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802119-802120. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802119-802120. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Node number(s) 802119, 802120, 802118 has disallowed modes.
+2026-09-21 08:45:27 [WARNING] Node number(s) 802119, 802120, 802118 has disallowed modes.
+2026-09-21 08:45:27 [WARNING] Node number(s) 802119, 802120, 802118 has disallowed modes.
+2026-09-21 08:45:27 [WARNING] Node number(s) 802119, 802120, 802118 has disallowed modes.
+2026-09-21 08:45:27 [WARNING] Node number(s) 802119, 802120, 802118 has disallowed modes.
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones , A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [ERROR] Segment id 3002A4-802121-802122 must not have non-zero speed if the next segment has boarding/alighting disallowed
+2026-09-21 08:45:27 [ERROR] Segment id 3002A4-802121-802122 must not have non-zero speed if the next segment has boarding/alighting disallowed
+2026-09-21 08:45:27 [ERROR] Segment id 3002A4-802121-802122 must not have non-zero speed if the next segment has boarding/alighting disallowed
+2026-09-21 08:45:27 [ERROR] Segment id 3002A4-802121-802122 must not have non-zero speed if the next segment has boarding/alighting disallowed
+2026-09-21 08:45:27 [ERROR] Segment id 3002A4-802121-802122 must not have non-zero speed if the next segment has boarding/alighting disallowed
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [ERROR] Link 802122-802123 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802122-802123 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802122-802123 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802122-802123 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802122-802123 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802122-802123. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802122-802123. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802122-802123. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802122-802123. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802122-802123. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link 802121-802122 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802121-802122 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802121-802122 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802121-802122 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link 802121-802122 has zero length. Link length can be zero only if linktype is 70. (vaihtokävelyt)
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802121-802122. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802121-802122. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802121-802122. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802121-802122. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [ERROR] Link type 1 for link 802121-802122. Link type 1 is out of use in Helmet 4+ versions
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Node number(s) 802123, 802122, 802121 has disallowed modes.
+2026-09-21 08:45:27 [WARNING] Node number(s) 802123, 802122, 802121 has disallowed modes.
+2026-09-21 08:45:27 [WARNING] Node number(s) 802123, 802122, 802121 has disallowed modes.
+2026-09-21 08:45:27 [WARNING] Node number(s) 802123, 802122, 802121 has disallowed modes.
+2026-09-21 08:45:27 [WARNING] Node number(s) 802123, 802122, 802121 has disallowed modes.
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [ERROR] Headway(s) missing for line(s) ['3002A2', '3002A2', '3002A2']
+2026-09-21 08:45:27 [ERROR] Headway(s) missing for line(s) ['3002A2', '3002A2', '3002A2']
+2026-09-21 08:45:27 [ERROR] Headway(s) missing for line(s) ['3002A2', '3002A2', '3002A2']
+2026-09-21 08:45:27 [ERROR] Headway(s) missing for line(s) ['3002A2', '3002A2', '3002A2']
+2026-09-21 08:45:27 [ERROR] Headway(s) missing for line(s) ['3002A2', '3002A2', '3002A2']
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Zonedata has fare zones A, B
+2026-09-21 08:45:27 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Network has fare zones A, B, O, C, D, 0000, V
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [DEBUG] Official node number intervals: (1, 35500, {'y', 'k', 's', 'v', 'c', 'a', 'f', 'h'}), (40000, 600000, {'y', 'k', 's', 'b', 'v', 'c', 'g', 'a', 'f', 'w', 'd', 'h', 'e'}), (800000, 800500, {'m', 'a', 'h', 'f'}), (801000, 801500, {'s', 'a', 'f', 'h', 'r', 'j'}), (802000, 806000, {'a', 'f', 't', 'h', 'p'}), (810000, 816000, {'a', 'f', 't', 'h', 'p'})
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [WARNING] Gradients missing for 97% of links.
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period vrk
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period vrk
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period vrk
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period vrk
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period vrk
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period aht
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period aht
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period aht
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period aht
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period aht
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period aht...
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period aht...
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period aht...
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period aht...
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period aht...
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period pt
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period pt
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period pt
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period pt
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period pt
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period pt...
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period pt...
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period pt...
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period pt...
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period pt...
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period iht
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period iht
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period iht
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period iht
+2026-09-21 08:45:27 [DEBUG] Created extra attributes for scenario <assignment.emme_bindings.mock_project.Scenario object at 0x0000019B2B3F5F90>, time period iht
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period iht...
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period iht...
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period iht...
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period iht...
+2026-09-21 08:45:27 [INFO] Calculates road charges for time period iht...
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] @korkeus extra_attribute has not been defined. Skipping adjustment of @kaltevuus values
+2026-09-21 08:45:27 [INFO] Pedestrian assignment started...
+2026-09-21 08:45:27 [INFO] Pedestrian assignment started...
+2026-09-21 08:45:27 [INFO] Pedestrian assignment started...
+2026-09-21 08:45:27 [INFO] Pedestrian assignment started...
+2026-09-21 08:45:27 [INFO] Pedestrian assignment started...
+2026-09-21 08:45:27 [INFO] Pedestrian assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Pedestrian assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Pedestrian assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Pedestrian assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Pedestrian assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Sets bike functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets bike functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets bike functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets bike functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets bike functions for scenario 19
+2026-09-21 08:45:27 [INFO] Bike assignment started...
+2026-09-21 08:45:27 [INFO] Bike assignment started...
+2026-09-21 08:45:27 [INFO] Bike assignment started...
+2026-09-21 08:45:27 [INFO] Bike assignment started...
+2026-09-21 08:45:27 [INFO] Bike assignment started...
+2026-09-21 08:45:27 [INFO] Bike assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Bike assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Bike assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Bike assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Bike assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Sets car and transit functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets car and transit functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets car and transit functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets car and transit functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets car and transit functions for scenario 19
+2026-09-21 08:45:27 [INFO] Car assignment started...
+2026-09-21 08:45:27 [INFO] Car assignment started...
+2026-09-21 08:45:27 [INFO] Car assignment started...
+2026-09-21 08:45:27 [INFO] Car assignment started...
+2026-09-21 08:45:27 [INFO] Car assignment started...
+2026-09-21 08:45:27 [INFO] Car assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Car assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Car assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Car assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Car assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 200
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 200
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 200
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 200
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 200
+2026-09-21 08:45:27 [WARNING] Car assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Car assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Car assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Car assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Car assignment not fully converged.
+2026-09-21 08:45:27 [INFO] Calculates cumulative travel times for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Calculates cumulative travel times for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Calculates cumulative travel times for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Calculates cumulative travel times for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Calculates cumulative travel times for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Congested transit assignment started...
+2026-09-21 08:45:27 [INFO] Congested transit assignment started...
+2026-09-21 08:45:27 [INFO] Congested transit assignment started...
+2026-09-21 08:45:27 [INFO] Congested transit assignment started...
+2026-09-21 08:45:27 [INFO] Congested transit assignment started...
+2026-09-21 08:45:27 [INFO] Congested transit assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Congested transit assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Congested transit assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Congested transit assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Congested transit assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 50
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 50
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 50
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 50
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 50
+2026-09-21 08:45:27 [WARNING] Congested transit assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Congested transit assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Congested transit assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Congested transit assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Congested transit assignment not fully converged.
+2026-09-21 08:45:27 [INFO] Sets bike functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets bike functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets bike functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets bike functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets bike functions for scenario 19
+2026-09-21 08:45:27 [INFO] Bike assignment started...
+2026-09-21 08:45:27 [INFO] Bike assignment started...
+2026-09-21 08:45:27 [INFO] Bike assignment started...
+2026-09-21 08:45:27 [INFO] Bike assignment started...
+2026-09-21 08:45:27 [INFO] Bike assignment started...
+2026-09-21 08:45:27 [INFO] Bike assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Bike assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Bike assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Bike assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Bike assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Sets car and transit functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets car and transit functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets car and transit functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets car and transit functions for scenario 19
+2026-09-21 08:45:27 [INFO] Sets car and transit functions for scenario 19
+2026-09-21 08:45:27 [INFO] Car assignment started...
+2026-09-21 08:45:27 [INFO] Car assignment started...
+2026-09-21 08:45:27 [INFO] Car assignment started...
+2026-09-21 08:45:27 [INFO] Car assignment started...
+2026-09-21 08:45:27 [INFO] Car assignment started...
+2026-09-21 08:45:27 [INFO] Car assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Car assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Car assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Car assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Car assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 400
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 400
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 400
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 400
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 400
+2026-09-21 08:45:27 [WARNING] Car assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Car assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Car assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Car assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Car assignment not fully converged.
+2026-09-21 08:45:27 [INFO] Calculates cumulative travel times for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Calculates cumulative travel times for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Calculates cumulative travel times for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Calculates cumulative travel times for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Calculates cumulative travel times for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Congested transit assignment started...
+2026-09-21 08:45:27 [INFO] Congested transit assignment started...
+2026-09-21 08:45:27 [INFO] Congested transit assignment started...
+2026-09-21 08:45:27 [INFO] Congested transit assignment started...
+2026-09-21 08:45:27 [INFO] Congested transit assignment started...
+2026-09-21 08:45:27 [INFO] Congested transit assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Congested transit assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Congested transit assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Congested transit assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Congested transit assignment performed for time period aht on scenario 19
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 50
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 50
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 50
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 50
+2026-09-21 08:45:27 [INFO] Stopping criteria: MAX_ITERATIONS, iteration 1 / 50
+2026-09-21 08:45:27 [WARNING] Congested transit assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Congested transit assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Congested transit assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Congested transit assignment not fully converged.
+2026-09-21 08:45:27 [WARNING] Congested transit assignment not fully converged.
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_vol_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_vol_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_vol_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_vol_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_vol_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_won_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_won_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_won_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_won_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_won_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_wor_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_won_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_won_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_won_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_won_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_won_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_vol_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_vol_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_vol_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_vol_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_vol_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_len_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_len_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_len_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_len_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_len_boa_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Transit attribute @transit_lei_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_len_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_len_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_len_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_len_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Node attribute @transit_len_trb_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @car_work_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @car_work_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @car_work_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @car_work_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @car_work_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @car_leisure_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @car_leisure_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @car_leisure_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @car_leisure_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @car_leisure_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @transit_work_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @transit_work_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @transit_work_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @transit_work_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @transit_work_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @transit_leisure_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @transit_leisure_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @transit_leisure_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @transit_leisure_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @transit_leisure_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @bike_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @bike_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @bike_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @bike_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @bike_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @trailer_truck_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @trailer_truck_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @trailer_truck_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @trailer_truck_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @trailer_truck_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @truck_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @truck_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @truck_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @truck_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @truck_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @van_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @van_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @van_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @van_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @van_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @bus_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @bus_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @bus_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @bus_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @bus_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @aux_transit_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @aux_transit_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @aux_transit_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @aux_transit_vrk aggregated to 24h (scenario 19)
+2026-09-21 08:45:27 [INFO] Link attribute @aux_transit_vrk aggregated to 24h (scenario 19)

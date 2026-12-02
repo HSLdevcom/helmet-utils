@@ -91,15 +91,25 @@ if __name__ == "__main__":
 
 It is also possible to recalculate zone input data based on predrawn zone geometries and landcover raster data. The zonedata operations require an installation of rasterio and rasterstats. The installation of these libraries can be tricky, but you can contact the maintainer of this helmet-utils for help if needed.
 
-A user can split existing zones into new ones using a GIS program, specifying the SIJ2023 parameter according to the centroids that are added to the network. The modified zones can then be used to recalculate landuse data. Population data is also adjusted according to landuse information, but should be manually adjusted afterwards.
+A user can split existing zones into new ones using a GIS program, assigning the target zone-ID column to match the centroid IDs. The modified zones can then be used to recalculate landuse data. Population data is also adjusted according to landuse information, but should be manually adjusted afterwards.
 
 
 ```python
 from helmet_utils.zonedata import zonedata_reader
 
 def main():
-    zonedata = zonedata_reader.get_helmet_zonedata("2023", "redrawn_zones.gpkg")
-    zonedata.recalculate_zonedata(output_path="2023_new", area_changes={292:[292, 295]}, split_areas=False)
+    zonedata = zonedata_reader.get_helmet_zonedata(
+        "2023",
+        zones_filepath="source_zones.gpkg",
+        landcover_filepath="landcover.tif",
+    )
+    zonedata.recalculate_zonedata(
+        output_path="2023_new",
+        new_zones_filename="redrawn_zones.gpkg",
+        area_changes={292: [292, 295]},
+        original_zone_id="sijoittelualue_id",
+        new_zone_id="zone_id",
+    )
 
 if __name__ == "__main__":
     main()
@@ -109,11 +119,19 @@ if __name__ == "__main__":
 Optionally, you can let the program redraw zone geometries automatically from added centroids
 
 ```python
+from helmet_utils.network import scenario_reader
 from helmet_utils.zonedata import zonedata_reader
 
 def main():
     zonedata = zonedata_reader.get_helmet_zonedata("2023")
-    zonedata.recalculate_zonedata(output_path="2023_new", split_areas=True, network_folder="scenario/folder/with/added/centroids")
+    scenario = scenario_reader.get_emme_scenario("scenario/folder/with/added/centroids")
+    zonedata.recalculate_zonedata(
+        output_path="2023_new",
+        split_areas=True,
+        network=scenario.network,
+        original_zone_id="SIJ2019",
+        new_zone_id="SIJ2023",
+    )
 
 if __name__ == "__main__":
     main()
@@ -138,20 +156,22 @@ You can also use `helmet_utils` through the command line, although some features
 The following command adds height data to the network:
 
 ```sh
-python -m helmet_utils add_height --scenario_folder path/to/scenario_folder --api_key your_api_key --processors 4 --output_folder output_folder
+python -m helmet_utils network add-height --scenario_folder path/to/scenario_folder --api-key your_api_key --processors 4 --output-folder output_folder
 ```
 
 The following command recalculates zonedata based on provided inputs:
 
 ```sh
-python -m helmet_utils recalculate_zonedata --zonedata_folder path/to/zonedata_folder --output_folder output_folder --zones path/to/zones.gpkg --area_changes "{1:[1,4,5], 2:[2,3]}"
+python -m helmet_utils zonedata recalculate-zonedata --zonedata-folder path/to/zonedata_folder --output-folder output_folder --zones path/to/new_zones.gpkg --area-changes "{\"1\":[1,4,5],\"2\":[2,3]}"
 ```
 
 Or, to split zones automatically based on the locations of added centroids:
 
 ```sh
-python -m helmet_utils recalculate_zonedata --zonedata_folder path/to/zonedata_folder --output_folder output_folder --scenario_folder path/to/scenario_folder --split_zones
+python -m helmet_utils zonedata recalculate-zonedata --zonedata-folder path/to/zonedata_folder --output-folder output_folder --network-folder path/to/scenario_folder --split-zones
 ```
+
+The source zone GeoPackage and landcover raster default to the files bundled with the package. Override them with `--source-zones` and `--landcover`. `--zones` is the target GeoPackage for manual recalculation. For non-HELMET schemas, set `--original-zone-id` and `--new-zone-id` to the corresponding columns; automatic splitting can also update a separate ID column with `--zone-id-column`.
 
 ### Command Line Arguments
 
@@ -164,12 +184,16 @@ python -m helmet_utils recalculate_zonedata --zonedata_folder path/to/zonedata_f
 
 #### `recalculate_zonedata` Command
 
-- `--zonedata_folder`: Path to the original zonedata folder for a specific year.
-- `--output_folder`: Folder to save the recalculated zonedata (optional).
-- `--zones`: Path to a .gpkg file with split zone geometries (required for manual splitting).
-- `--area_changes`: Area changes in dictionary format, e.g., `"{1:[1,4,5], 2:[2,3]}"`, where keys are original zone SIJ2023 ids, and the values are lists representing the new zones (required for manual splitting).
-- `--scenario_folder`: Path to the exported EMME scenario/network folder with added centroids (required for automatic splitting).
-- `--split_zones`: Flag to split zones based on the locations of the added centroids (required for automatic splitting).
+- `--zonedata-folder`: Path to the original zonedata folder for a specific year.
+- `--output-folder`: Folder to save recalculated zonedata (defaults to `recalculated_zonedata`).
+- `--zones`: Target `.gpkg` file with new/split geometries (required for manual recalculation).
+- `--source-zones`: Optional source zone `.gpkg`; defaults to the bundled zone file.
+- `--landcover`: Optional landcover raster; defaults to the bundled raster.
+- `--area-changes`: Optional JSON mapping of source zone IDs to lists of target zone IDs.
+- `--original-zone-id` / `--new-zone-id`: Source and target ID columns (defaults: `SIJ2019` / `SIJ2023`).
+- `--zone-id-column`: Additional target ID column to update during automatic splitting (default: `SIJ_ID`).
+- `--network-folder`: Exported EMME scenario with added centroids (required with automatic splitting).
+- `--split-zones`: Split zones based on the locations of the added centroids.
 
 For more information on the available commands and options, run:
 

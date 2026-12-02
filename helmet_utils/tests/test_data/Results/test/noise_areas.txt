@@ -1,0 +1,7 @@
+	area	population
+helsinki_cbd	0.00000	0.00000
+helsinki_other	0.00000	0.00000
+espoo_vant_kau	0.00000	0.00000
+surround_train	0.00000	0.00000
+surround_other	0.00000	0.00000
+peripheral	0.00000	0.00000

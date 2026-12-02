@@ -10,7 +10,7 @@ from tabulate import tabulate
 
 
 class EmmeScenario:
-    def __init__(self, network: EmmeNetwork, transit: TransitNetwork, input_folder: str, project_name: str, scenario_name: str, link_shape: pd.DataFrame=None, modes=None, turns=None, vehicles=None):
+    def __init__(self, network: EmmeNetwork, transit: TransitNetwork, input_folder: str, project_name: str, scenario_name: str, link_shape: pd.DataFrame|None=None, modes=None, turns=None, vehicles=None):
         self.network = network
         self.transit = transit
         self.input_folder = input_folder

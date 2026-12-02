@@ -1,6 +1,7 @@
 import argparse
 import warnings
-import ast
+import json
+from pathlib import Path
 from helmet_utils.network import scenario_reader
 from helmet_utils.zonedata import zonedata_reader
 
@@ -13,64 +14,111 @@ def add_height_data(scenario_folder: str, api_key: str, processors: int, output_
     scenario = scenario_reader.get_emme_scenario(scenario_folder)
     network = scenario.network
     network.add_gradients(api_key, processors=processors, full=full)
+    output_folder = output_folder or f"updated_{Path(scenario.input_folder).name}"
     network.export_extra_links(output_folder=output_folder)
     network.export_extra_nodes(output_folder=output_folder)
 
-    print(f"Height data added to network. Updated network saved to {output_folder or f'updated_{scenario_reader.input_folder}'}")
+    print(f"Height data added to network. Updated network saved to {output_folder}")
 
-def recalculate_zone_data(zonedata_folder:str, split_areas:bool, area_changes=None, output_folder: str = None, network_folder:str = None, zones:str=None, landcover:str=None, use_landcover:bool=False):
-    zonedata = zonedata_reader.get_helmet_zonedata(zonedata_folder, zones_filepath=zones, landcover_filepath=landcover)
-    zonedata.recalculate_zonedata(output_path=output_folder, split_areas=split_areas, area_changes=area_changes, network_folder=network_folder,distribute_using_building_data=not use_landcover)
+def recalculate_zone_data(
+    zonedata_folder: str,
+    split_areas: bool,
+    area_changes=None,
+    output_folder: str = None,
+    network_folder: str = None,
+    zones: str = None,
+    landcover: str = None,
+    source_zones: str = None,
+    original_zone_id: str = "SIJ2019",
+    new_zone_id: str = "SIJ2023",
+    zone_id_column: str = "SIJ_ID",
+):
+    zonedata = zonedata_reader.get_helmet_zonedata(
+        zonedata_folder,
+        zones_filepath=source_zones,
+        landcover_filepath=landcover,
+    )
+    network = None
+    if network_folder is not None:
+        network = scenario_reader.get_emme_scenario(network_folder).network
+    zonedata.recalculate_zonedata(
+        output_path=output_folder or "recalculated_zonedata",
+        new_zones_filename=zones,
+        original_zone_id=original_zone_id,
+        new_zone_id=new_zone_id,
+        split_areas=split_areas,
+        network=network,
+        area_changes=area_changes,
+        zone_id_column=zone_id_column,
+    )
 
 
 def main():
     parser = argparse.ArgumentParser(description="Helmet Utils CLI")
-    subparsers = parser.add_subparsers(dest="command")
+    subparsers = parser.add_subparsers(dest="operation")
 
-    # Subparser for adding height data to the network
-    parser_add_height = subparsers.add_parser("add_height", help="Add height data to the network")
-    parser_add_height.add_argument("-s", "--scenario_folder", type=str, required=True, help="Path to the exported EMME scenario/network folder")
-    parser_add_height.add_argument("-a", "--api_key", type=str, required=True, help="Maanmittauslaitos API key for reading height data (https://www.maanmittauslaitos.fi/rajapinnat/api-avaimen-ohje)")
-    parser_add_height.add_argument("-p", "--processors", type=int, default=2, help="Number of processors to use, 2 or 4")
-    parser_add_height.add_argument("-o", "--output_folder", type=str, help="Folder to save the updated network")
+    # Subparser for network operations
+    parser_network = subparsers.add_parser("network", help="Network operations")
+    parser_network.add_argument("action", choices=["add-height"], help="Action to perform on the network")
+    parser_network.add_argument("-s", "--scenario_folder", type=str, required=True, help="Path to the exported EMME scenario/network folder")
+    parser_network.add_argument("-a", "--api-key", type=str, required=True, help="Maanmittauslaitos API key for reading height data (https://www.maanmittauslaitos.fi/rajapinnat/api-avaimen-ohje)")
+    parser_network.add_argument("-p", "--processors", type=int, default=2, help="Number of processors to use, 2 or 4")
+    parser_network.add_argument("-o", "--output-folder", type=str, help="Folder to save the updated network")
 
-    # Subparser for recalculating zonedata
-    parser_recalculate_zonedata = subparsers.add_parser("recalculate_zonedata", help="Recalculate zonedata based on provided inputs")
-    parser_recalculate_zonedata.add_argument("-d", "--zonedata_folder", type=str, required=True, help="Path to the original zonedata folder for a specific year")
-    parser_recalculate_zonedata.add_argument("-o", "--output_folder", type=str, help="Folder to save the recalculated zonedata")
-    parser_recalculate_zonedata.add_argument("-l", "--landcover", type=str, help="Path to the landcover data file")
-    parser_recalculate_zonedata.add_argument("--do_not_use_buildings", action="store_true", help="Use landcover data instead of building data for recalculating zonedata")
-    
-    # If the user wants to split zones, there are two possible methods, either splitting manually and passing in the split zone geometries and changes, or automatically splitting.
-    # These two must be used together:
-    parser_recalculate_zonedata.add_argument("-z", "--zones", type=str, help=".gpkg file with split zone geometries.")
-    parser_recalculate_zonedata.add_argument("--area_changes", type=str, help="Area changes of the form '{1:[1,4,5], 2:[2,3]}', where 1 and 2 are the original zone numbers and the lists contain the new zones after splitting. Must represent changes in the zone geometry.")
-    # Or these two must be used together, but not with the last two:
-    parser_recalculate_zonedata.add_argument("-s", "--scenario_folder", type=str, help="Path to the exported EMME scenario/network folder with added centroids")
-    parser_recalculate_zonedata.add_argument("--split_zones", action="store_true", help="Split zones based on the locations of the added centroids")
+    # Subparser for zone input data operations
+    parser_zonedata = subparsers.add_parser("zonedata", help="Zone input data operations")
+    parser_zonedata.add_argument("action", choices=['recalculate-zonedata'])
+    parser_zonedata.add_argument("-z", "--zonedata-folder", "--zonedata_folder", type=str, required=True, help="Path to the original zonedata folder for a specific year")
+    parser_zonedata.add_argument("-o", "--output-folder", "--output_folder", type=str, help="Folder to save the recalculated zonedata")
+    parser_zonedata.add_argument("--zones", type=str, help="Target .gpkg file with new/split zone geometries.")
+    parser_zonedata.add_argument("--source-zones", type=str, help="Source zone .gpkg file. Defaults to the bundled zone file.")
+    parser_zonedata.add_argument("--landcover", type=str, help="Landcover raster. Defaults to the bundled raster.")
+    parser_zonedata.add_argument("--area-changes", "--area_changes", type=str, help="JSON mapping source zone IDs to lists of target zone IDs.")
+    parser_zonedata.add_argument("--original-zone-id", default="SIJ2019", help="Source zone ID column (default: SIJ2019).")
+    parser_zonedata.add_argument("--new-zone-id", default="SIJ2023", help="Target zone ID column (default: SIJ2023).")
+    parser_zonedata.add_argument("--zone-id-column", default="SIJ_ID", help="Additional zone ID column to update during automatic splitting.")
+    parser_zonedata.add_argument("--network-folder", "--network_folder", type=str, help="Exported EMME scenario with centroids for automatic splitting.")
+    parser_zonedata.add_argument("--split-zones", "--split_zones", action="store_true", help="Split zones based on the locations of the added centroids.")
 
     args = parser.parse_args()
 
-    if args.command == "add_height":
-        add_height_data(args.scenario_folder, args.api_key, args.processors, args.output_folder)
-    elif args.command == "recalculate_zonedata":
-        if (args.zones and args.area_changes) and args.split_zones:
-            print("Error: You cannot use both manual and automatic zone splitting methods at the same time.")
-            return
-        if not (args.zones and args.area_changes) and not args.split_zones:
-            print("Error: You must provide either manual or automatic zone splitting information.")
-            return
-        area_changes = ast.literal_eval(args.area_changes) if args.area_changes else None
-        recalculate_zone_data(
-            zonedata_folder=args.zonedata_folder,
-            split_areas=args.split_zones,
-            area_changes=area_changes,
-            output_folder=args.output_folder,
-            network_folder=args.scenario_folder,
-            zones=args.zones,
-            landcover=args.landcover,
-            use_landcover=args.landcover
-        )
+    if args.operation == "network":
+        if args.action == "add-height":
+            add_height_data(args.scenario_folder, args.api_key, args.processors, args.output_folder)
+    elif args.operation == "zonedata":
+        if args.action == "recalculate-zonedata":
+            if args.split_zones:
+                if args.network_folder is None:
+                    parser_zonedata.error("--network-folder is required with --split-zones.")
+                if args.zones is not None or args.area_changes is not None:
+                    parser_zonedata.error("--zones/--area-changes cannot be combined with --split-zones.")
+            elif args.zones is None:
+                parser_zonedata.error("--zones is required unless --split-zones is selected.")
+            elif args.network_folder is not None:
+                parser_zonedata.error("--network-folder can only be used with --split-zones.")
+
+            area_changes = json.loads(args.area_changes) if args.area_changes else None
+            if area_changes is not None:
+                area_changes = {
+                    int(source_id) if str(source_id).lstrip("-").isdigit() else source_id: [
+                        int(zone_id) if str(zone_id).lstrip("-").isdigit() else zone_id
+                        for zone_id in target_ids
+                    ]
+                    for source_id, target_ids in area_changes.items()
+                }
+            recalculate_zone_data(
+                zonedata_folder=args.zonedata_folder,
+                split_areas=args.split_zones,
+                area_changes=area_changes,
+                output_folder=args.output_folder,
+                network_folder=args.network_folder,
+                zones=args.zones,
+                landcover=args.landcover,
+                source_zones=args.source_zones,
+                original_zone_id=args.original_zone_id,
+                new_zone_id=args.new_zone_id,
+                zone_id_column=args.zone_id_column,
+            )
     else:
         parser.print_help()
 

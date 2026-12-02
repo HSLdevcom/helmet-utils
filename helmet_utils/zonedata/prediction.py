@@ -47,7 +47,7 @@ def read_and_process_data(pop_file, wrk_file):
     return df
 
 
-def calculate_landuse_metrics(gdf, year):
+def calculate_landuse_metrics(gdf, year, zone_id_column="SIJ2019"):
     gdf['kokonaispinta-ala'] = gdf['geometry'].area*0.000001
     gdf = gdf.fillna(0)
     gdf['id'] = gdf.index
@@ -61,14 +61,20 @@ def calculate_landuse_metrics(gdf, year):
         gdf['kosteikko'] = (gdf[41] + gdf[42] + gdf[43] + gdf[44] + gdf[45] + gdf[46]) * AREA_MULTIPLIER
     gdf['kokonaispinta-ala'] = gdf.apply(lambda row: row['rakennettu pinta-ala'] if row['rakennettu pinta-ala'] > row['kokonaispinta-ala'] else row['kokonaispinta-ala'], axis=1)
 
-    gdf = gdf[['SIJ2019', 'geometry', 'kokonaispinta-ala', 'rakennettu pinta-ala','vesi','kosteikko']]
+    gdf = gdf[[zone_id_column, 'geometry', 'kokonaispinta-ala', 'rakennettu pinta-ala','vesi','kosteikko']]
 
     gdf['suhteellinen_kosteikko'] = gdf['kosteikko'] / (gdf['kokonaispinta-ala'] - gdf['vesi'])
     gdf['suhteellinen_rakennettu'] = gdf['rakennettu pinta-ala'] / (gdf['kokonaispinta-ala'] - gdf['vesi'])
 
     return gdf
 
-def main():
+def main(
+    zone_id_column="SIJ2019",
+    centroids_filepath="centroids.tsv",
+    zones_filepath="sijoittelualueet/sijoittelualueet2019.shp",
+    landcover_2018_filepath="corine_data/landcover.tif",
+    landcover_2012_filepath="corine_data/landcover_2012.tif",
+):
     # 2012 data is in a slightly different format
     pop_2012 = pd.read_csv('2012/wrk_pop_2012.tsv', sep='\t', index_col=0, comment="#", header=0)
 
@@ -105,15 +111,15 @@ def main():
     metro_2040 = gpd.GeoDataFrame(metro_stations_2040, geometry=gpd.points_from_xy(metro_stations_2040['X-coord'], metro_stations_2040['Y-coord']), crs='EPSG:3879')
 
     # Read zone centroid location data, used with distance metrics
-    centroids_df = pd.read_csv("centroids.tsv", sep="\s+")
-    centroids = gpd.GeoDataFrame(centroids_df, geometry=gpd.points_from_xy(centroids_df['X-coord'], centroids_df['Y-coord']), crs='EPSG:3879')[['SIJ2019', 'geometry']]
+    centroids_df = pd.read_csv(centroids_filepath, sep=r"\s+")
+    centroids = gpd.GeoDataFrame(centroids_df, geometry=gpd.points_from_xy(centroids_df['X-coord'], centroids_df['Y-coord']), crs='EPSG:3879')[[zone_id_column, 'geometry']]
 
     # Read zone data and augment it with landcover raster data
-    zones = gpd.read_file("sijoittelualueet/sijoittelualueet2019.shp")
+    zones = gpd.read_file(zones_filepath)
     zones.crs = 'EPSG:3879'
     zones = zones.to_crs('EPSG:3067')  # CORINE uses the national crs
-    stats_2018 = rasterstats.zonal_stats(zones.geometry, 'corine_data/landcover.tif', categorical=True)
-    stats_2012 = rasterstats.zonal_stats(zones.geometry, 'corine_data/landcover_2012.tif', categorical=True)
+    stats_2018 = rasterstats.zonal_stats(zones.geometry, landcover_2018_filepath, categorical=True)
+    stats_2012 = rasterstats.zonal_stats(zones.geometry, landcover_2012_filepath, categorical=True)
     df_2018 = pd.DataFrame(data=stats_2018)
     df_2012 = pd.DataFrame(data=stats_2012)
     gdf_2012 = zones.join(df_2012)
@@ -128,40 +134,39 @@ def main():
     local_centers = [102, 271, 1401, 1423, 1225, 2370, 2282, 2151, 2691, 4075, 4333, 4492, 6061, 7232, 8315, 9301, 10205, 12263, 11043, 14004, 13031, 16012, 20007, 23016, 26003, 27047]
 
 
-    gdf_2018 = calculate_landuse_metrics(gdf_2018, 2018)
+    gdf_2018 = calculate_landuse_metrics(gdf_2018, 2018, zone_id_column)
     def get_distance_to_center(row, centers):
-        center_geom = gdf_2018[gdf_2018['SIJ2019'].isin(centers)]['geometry_centroid']
+        center_geom = gdf_2018[gdf_2018[zone_id_column].isin(centers)]['geometry_centroid']
         return row['geometry_centroid'].distance(center_geom).min()
 
     def get_distance_to_station(row, stations):
         return row['geometry_centroid'].distance(stations['geometry']).min()
 
-    gdf_2018_centroids = pd.merge(gdf_2018, centroids, how='inner', on='SIJ2019', suffixes=(None, '_centroid'))
+    gdf_2018_centroids = pd.merge(gdf_2018, centroids, how='inner', on=zone_id_column, suffixes=(None, '_centroid'))
     gdf_2018 = gpd.GeoDataFrame(gdf_2018_centroids, geometry='geometry')
 
 
     gdf_2018['dist_region_center'] = gdf_2018.apply(lambda row: get_distance_to_center(row, region_center), axis=1)
     gdf_2018['dist_local_center'] = gdf_2018.apply(lambda row: get_distance_to_center(row, local_centers), axis=1)
     df_2018_copy = gdf_2018.copy()
-    df_2040 = X_merged_40 = pd.merge(X_merged_18_40, df_2018_copy, how='inner', left_index=True, right_on="SIJ2019")
+    df_2040 = X_merged_40 = pd.merge(X_merged_18_40, df_2018_copy, how='inner', left_index=True, right_on=zone_id_column)
     gdf_2040 = gpd.GeoDataFrame(df_2040, geometry='geometry')
-    gdf_2018 = gdf_2018[['SIJ2019', 'geometry', 'geometry_centroid', 'kokonaispinta-ala','vesi', 'suhteellinen_rakennettu', 'suhteellinen_kosteikko', 'dist_region_center', 'dist_local_center']]
-    X_merged_40 = pd.merge(X_merged_18_40, gdf_2018, how='inner', left_index=True, right_on="SIJ2019")
+    gdf_2018 = gdf_2018[[zone_id_column, 'geometry', 'geometry_centroid', 'kokonaispinta-ala','vesi', 'suhteellinen_rakennettu', 'suhteellinen_kosteikko', 'dist_region_center', 'dist_local_center']]
+    X_merged_40 = pd.merge(X_merged_18_40, gdf_2018, how='inner', left_index=True, right_on=zone_id_column)
     gdf_40 = gpd.GeoDataFrame(X_merged_40, geometry='geometry')
 
-    gdf_2012 = calculate_landuse_metrics(gdf_2012, 2012)
+    gdf_2012 = calculate_landuse_metrics(gdf_2012, 2012, zone_id_column)
 
-
-    gdf_2012 = gdf_2012[['SIJ2019', 'suhteellinen_rakennettu','suhteellinen_kosteikko']]
+    gdf_2012 = gdf_2012[[zone_id_column, 'suhteellinen_rakennettu','suhteellinen_kosteikko']]
 
     # gdf_2018 = gdf_2018[['SIJ2019', 'geometry', 'geometry_centroid', 'suhteellinen_rakennettu', 'suhteellinen_kosteikko', 'dist_region_center', 'dist_local_center']]
 
 
-    merged = pd.merge(gdf_2018, gdf_2012, how='inner', on='SIJ2019', suffixes=('_2018', '_2012'))
+    merged = pd.merge(gdf_2018, gdf_2012, how='inner', on=zone_id_column, suffixes=('_2018', '_2012'))
     # merged = merged.drop(['kokonaispinta-ala_2012', 'vesi_2018', 'kosteikko_2018'], axis=1)
     # merged = merged.rename(columns={'kokonaispinta-ala_2018':'kokonaispinta-ala', 'vesi_2012':'vesi', 'kosteikko_2012':'kosteikko'})
 
-    X_merged_18 = pd.merge(X_merged_12_18, merged, how='inner', left_index=True, right_on="SIJ2019")
+    X_merged_18 = pd.merge(X_merged_12_18, merged, how='inner', left_index=True, right_on=zone_id_column)
     gdf_18 = gpd.GeoDataFrame(X_merged_18, geometry='geometry')
 
 
@@ -290,7 +295,7 @@ def main():
     print(f"Työpaikkojen muutos: +{np.around(100*(gdf_2040['wrk_total_2'].sum() / gdf_2040['wrk_total_1'].sum())-100, 2)} %")
     print(f"Asukasmäärän muutos: +{np.around(100*(gdf_2040['pop_total_2'].sum() / gdf_2040['pop_total_1'].sum())-100, 2)} %")
 
-    preds = gdf_2040[['prediction', 'SIJ2019']].set_index('SIJ2019').sort_index()
+    preds = gdf_2040[['prediction', zone_id_column]].set_index(zone_id_column).sort_index()
     preds.index = preds.index.astype(int)
     preds.to_csv('ennuste.tsv', sep='\t')
 

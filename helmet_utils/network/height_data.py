@@ -1,305 +1,263 @@
 from __future__ import annotations
 
 import os
-import httpx
-import rasterio
-import tempfile
 import time
+import tempfile
 import multiprocessing
+from concurrent.futures import ProcessPoolExecutor, as_completed
+from typing import Dict, Tuple, Iterable, TYPE_CHECKING
 from pathlib import Path
 
+import httpx
+import rasterio
 import numpy as np
-import pandas as pd
 import geopandas as gpd
-from shapely.geometry import Point, LineString, MultiPolygon
-from shapely.ops import split
+from shapely.geometry import Point
 from rtree import index
-from concurrent.futures import ProcessPoolExecutor, as_completed
 
+from helmet_utils.utility_functions.zones import quadrat_cut_geometry
 
-pd.options.display.float_format = '{:.6f}'.format
+if TYPE_CHECKING:
+    from .emme_network import EmmeNetwork, Node
 
 
 class HeightData:
-    def __init__(self, api_key, network):
-        self.nodes = network.nodes.to_crs("EPSG:3067")[['Node', 'is_centroid', 'geometry']].copy()
-        self.links = network.to_crs("EPSG:3067")[['From', 'To', 'geometry']].copy()
-        self.api_key = api_key
+    def __init__(self, api_key: str, network: EmmeNetwork) -> None:
+        self.api_key: str = api_key
+        self.network: EmmeNetwork = network
+
+        # Only regular nodes
+        self.nodes: Dict[int, Node] = network.regular_nodes
+
+        self.gdf_squares: gpd.GeoDataFrame | None = None
+
+    @staticmethod
+    def _split_geodataframe(gdf: gpd.GeoDataFrame, n_chunks: int) -> list[gpd.GeoDataFrame]:
+        if gdf.empty:
+            return []
+
+        n_chunks = max(1, min(int(n_chunks), len(gdf)))
+        boundaries = np.linspace(0, len(gdf), n_chunks + 1, dtype=int)
+        return [
+            gdf.iloc[start:end].copy()
+            for start, end in zip(boundaries[:-1], boundaries[1:])
+            if start < end
+        ]
+
+    def add_height_data_parallel(self, processors: int = 4, node_ids: Iterable[int] | None = None) -> None:
+        processors = max(1, min(processors, multiprocessing.cpu_count()))
+
+        print("Preparing nodes...")
+
+        if node_ids is not None:
+            nodes = {node_id: self.nodes[node_id] for node_id in node_ids if node_id in self.nodes}
+        else:
+            nodes = self.nodes
+
+        if not nodes:
+            print("No nodes available for elevation processing.")
+            return
+
+        node_coords: Dict[int, Tuple[float, float]] = {
+            node_id: (node.geometry.x, node.geometry.y)
+            for node_id, node in nodes.items()
+        }
+
+        gdf_nodes: gpd.GeoDataFrame = gpd.GeoDataFrame(
+            {"node_id": list(node_coords.keys())},
+            geometry=[Point(xy) for xy in node_coords.values()],
+            crs="EPSG:3879"
+        ).to_crs("EPSG:3067")
+
+        self._prepare_area(gdf_nodes)
+
+        if self.gdf_squares is None or self.gdf_squares.empty:
+            print("No square tiles overlap the requested nodes.")
+            return
+
+        squares = self.gdf_squares.explode(index_parts=False)
+        square_chunks = HeightData._split_geodataframe(squares, processors)
+
+        print(f"Processing elevation data using {processors} processors...")
+
+        updated_points: Dict[int, Point] = {}
+        futures_to_watch = []
+
+        with ProcessPoolExecutor(max_workers=processors) as executor:
+            futures = [
+                executor.submit(
+                    HeightData.process_squares,
+                    chunk,
+                    gdf_nodes,
+                    self.api_key
+                )
+                for chunk in square_chunks
+            ]
+
+            for i, future in enumerate(as_completed(futures), 1):
+                result: Dict[int, Point] = future.result()
+                updated_points.update(result)
+                print(f"Progress: {int(i / len(futures) * 100)}%", end="\r")
+
+        # Update Node geometries (adds Z-coordinates)
+        for node_id, point in updated_points.items():
+            if node_id in self.network.nodes:
+                self.network.nodes[node_id].geometry = point
+
+        print("\nFinished elevation processing.")
+
+    def gradient(self, elevation_fixes: Path | None = None) -> None:
+        print("Calculating gradients...")
+
+        # Optional manual fixes
+        if elevation_fixes:
+            import pandas as pd
+            df = pd.read_csv(elevation_fixes)
+
+            for _, row in df.iterrows():
+                node = self.network.nodes.get(row["node"])
+                if node:
+                    node.extra_attrs["@korkeus"] = float(row["elevation"])
+                    geom = node.geometry
+                    node.geometry = Point(geom.x, geom.y, float(row["elevation"]))
+
+        # --- Compute gradients ---
+        for link in self.network.links.values():
+            i_node = link.i_node
+            j_node = link.j_node
+
+            z_i: float = i_node.geometry.z if i_node.geometry.has_z else 0.0
+            z_j: float = j_node.geometry.z if j_node.geometry.has_z else 0.0
+
+            # Store node elevations
+            i_node.extra_attrs["@korkeus"] = z_i
+            j_node.extra_attrs["@korkeus"] = z_j
+
+            # Skip connectors
+            if link.is_connector or j_node.id <= 0:
+                slope = 0.0
+            else:
+                dist: float = i_node.geometry.distance(j_node.geometry)
+                slope: float = ((z_i - z_j) / dist) * 100 if dist > 0 else 0.0
+
+            link.extra_attrs["@kaltevuus"] = slope
+
+        print("Gradient calculation complete.")
 
 
-    def process_half_squares(self, half_squares, api_key: str, nodes):
-        idx = self.build_index(nodes)  # Build the index in the local process
-        processed_squares = []
-        for i, coords in enumerate(half_squares.bounds.values):
-            coords_buff = coords + [-10, -10, 10, 10]
-            potential = list(idx.intersection(coords_buff))
-            if not potential:
+    @staticmethod
+    def process_squares(
+        squares: gpd.GeoDataFrame,
+        gdf_nodes: gpd.GeoDataFrame,
+        api_key: str
+    ) -> Dict[int, Point]:
+
+        if squares.empty:
+            return {}
+
+        idx = HeightData.build_index(gdf_nodes)
+        results: Dict[int, Point] = {}
+
+        for bounds in squares.bounds.values:
+            min_x, min_y, max_x, max_y = bounds
+            padded_bounds = (min_x - 10, min_y - 10, max_x + 10, max_y + 10)
+            candidates = list(idx.intersection(padded_bounds))
+
+            if not candidates:
                 continue
 
-            points_with_elevations = self.read_height_data_parallel(
-                np.asarray(nodes.loc[potential].union_all().buffer(20).bounds),
-                api_key,
-                nodes.loc[potential]['geometry']
-            )
-            processed_squares.append((points_with_elevations.index, points_with_elevations))
-        return processed_squares
+            subset = gdf_nodes.iloc[candidates]
+            bbox = subset.union_all().buffer(20).bounds
 
-    def add_height_data_parallel(self, processors=2):
-        available_processors = multiprocessing.cpu_count()
-        if processors > available_processors:
-            print(f"Warning: Specified number of processors ({processors}) exceeds available CPU cores ({available_processors}). Using {available_processors} processors instead.")
-            processors = available_processors
+            elevations = HeightData.fetch_elevation(bbox, subset, api_key)
+            results.update(elevations)
 
-        print("Writing height data requires you to nest your code inside ")
-        print("a main function and protect the main module with")
-        print("\tif __name__ == '__main__':")
-        print("\t\tmain()")
-        print("\ninstead of writing python code outside a main function\n")
-        centroids = self.nodes[self.nodes['is_centroid']==1].copy()
-        centroids['geometry'] = centroids.apply(lambda row: Point([row.geometry.x, row.geometry.y, 0.0]), axis=1)
-        self.nodes.loc[centroids.index, 'geometry'] = centroids['geometry']
-        not_centroids = self.nodes[self.nodes['is_centroid'] == 0].copy()
-        self._prepare_area(not_centroids)
-        num_squares = len(self.gdf_squares.explode(index_parts=False).index)
-        half = num_squares // 2
-        quarter = half // 2
-        # Split the squares based on the number of processors
-        squares_split = np.array_split(self.gdf_squares.explode(index_parts=False), processors)
-        first_half = self.gdf_squares.explode(index_part=False).iloc[:half]
-        second_half = self.gdf_squares.explode(index_part=False).iloc[half:]
-
-        first_quarter = self.gdf_squares.explode(index_parts=False).iloc[:quarter]
-        second_quarter = self.gdf_squares.explode(index_parts=False).iloc[quarter:half]
-        third_quarter = self.gdf_squares.explode(index_parts=False).iloc[half:half+quarter]
-        fourth_quarter = self.gdf_squares.explode(index_parts=False).iloc[half+quarter:]
+        return results
 
 
-        print(f"Number of raster squares: {num_squares}")
-        print(f"Reading elevation data and appending to network using {processors} processors...")
-        print()
-        quarters_done = 0
-        updated_points = {}
-        with ProcessPoolExecutor(max_workers=processors) as executor:
-            # TODO: Add the ability to use any number of processors
-            # futures = [executor.submit(self.process_half_squares, squares, self.api_key, not_centroids) for squares in squares_split]
-            if processors == 2:
-                future_first_half = executor.submit(self.process_half_squares, first_half, self.api_key, not_centroids)
-                future_second_half = executor.submit(self.process_half_squares, second_half, self.api_key, not_centroids)
-                process_pool = [future_first_half, future_second_half]
-            else:
-                future_first_quarter = executor.submit(self.process_half_squares, first_quarter, self.api_key, not_centroids)
-                future_second_quarter = executor.submit(self.process_half_squares, second_quarter, self.api_key, not_centroids)
-                future_third_quarter = executor.submit(self.process_half_squares, third_quarter, self.api_key, not_centroids)
-                future_fourth_quarter = executor.submit(self.process_half_squares, fourth_quarter, self.api_key, not_centroids)
-                process_pool = [future_first_quarter, future_second_quarter, future_third_quarter, future_fourth_quarter]
+    @staticmethod
+    def fetch_elevation(
+        bounds: Tuple[float, float, float, float],
+        subset: gpd.GeoDataFrame,
+        api_key: str
+    ) -> Dict[int, Point]:
 
-            print("Processing...", end='\r')
-            quarters_done = 0
-            updated_points = {}
-            for i, future in enumerate(as_completed(process_pool)):
+        x1, y1, x2, y2 = bounds
+
+        url = (
+            "https://avoin-karttakuva.maanmittauslaitos.fi/ortokuvat-ja-korkeusmallit/wcs/v2"
+            f"?service=WCS&version=2.0.1&request=GetCoverage&api-key={api_key}"
+            "&CoverageID=korkeusmalli_2m"
+            f"&SUBSET=E({int(x1)},{int(x2)})"
+            f"&SUBSET=N({int(y1)},{int(y2)})"
+            "&format=image/tiff&geotiff:compression=LZW"
+        )
+
+        def fetch() -> httpx.Response:
+            last_error: httpx.RequestError | None = None
+            for attempt in range(3):
                 try:
-                    points_with_elevations = future.result()
-                except Exception as e:
-                    print(f"Error processing future {i}: {e}")
-                    continue
+                    r = httpx.get(url, timeout=10)
+                    r.raise_for_status()
+                    return r
+                except httpx.RequestError as exc:
+                    last_error = exc
+                    if attempt < 2:
+                        time.sleep(2)
+            raise RuntimeError("Failed to fetch elevation data after 3 attempts") from last_error
 
-                if i + 1 > quarters_done:
-                    print(f"Processing... {int((i + 1) * (100 / processors))}% done.", end='\r')
-                    quarters_done += 1
-                    for points in points_with_elevations:
-                        updated_points.update(points[1])
-        
-        for i, point in updated_points.items():
-            self.nodes.loc[i, 'geometry'] = point
-        print("\nFinished processing height data!")
-        return self.nodes
-    
-    def _prepare_area(self, nodes: gpd.GeoDataFrame):
-        print("Cutting model area into manageable squares...", end='\r')
-        network_area = nodes.union_all().convex_hull
-        geometry_cut = self.quadrat_cut_geometry(network_area.buffer(10), quadrat_width=9500) 
-        self.gdf_squares = gpd.GeoDataFrame(geometry=pd.Series(geometry_cut), crs="EPSG:3067")
-        
-        # Drop squares that don't include nodes
-        idx = self.build_index(nodes)
-        self.gdf_squares['has_nodes'] = self.gdf_squares['geometry'].apply(lambda square: any(idx.intersection(square.bounds)))
-        self.gdf_squares = self.gdf_squares[self.gdf_squares['has_nodes']].drop(columns=['has_nodes'])
-
-        print("Cutting model area into manageable squares... Done!")
-    
-    @staticmethod
-    def read_height_data_parallel(coords, api_key, points_list):
-        def fetch_with_retries(url, max_retries=3, timeout=10, retry_delay=2):
-                """
-                Fetch a URL with retry logic.
-                
-                Parameters:
-                - url: The URL to fetch.
-                - max_retries: Maximum number of retries on failure.
-                - timeout: Timeout for the request.
-                - retry_delay: Delay between retries in seconds.
-                
-                Returns:
-                - Response object from httpx.
-                """
-                attempt = 0
-                while attempt < max_retries:
-                    try:
-                        response = httpx.get(url, timeout=timeout)
-                        response.raise_for_status()  # Raise an HTTPError for bad responses
-                        return response
-                    except httpx.RequestError as e:
-                        print(f"Request failed: {e}. Retrying in {retry_delay} seconds...")
-                    except httpx.HTTPStatusError as e:
-                        print(f"HTTP error occurred: {e}. Retrying in {retry_delay} seconds...")
-                    except Exception as e:
-                        print(f"An unexpected error occurred: {e}. Retrying in {retry_delay} seconds...")
-                    
-                    attempt += 1
-                    time.sleep(retry_delay)
-                
-                raise Exception(f"Failed to fetch URL {url} after {max_retries} retries.")
-
-        x1, y1, x2, y2 = coords
-        url = f"https://avoin-karttakuva.maanmittauslaitos.fi/ortokuvat-ja-korkeusmallit/wcs/v2?service=WCS&version=2.0.1&request=GetCoverage&api-key={api_key}&CoverageID=korkeusmalli_2m&SUBSET=E({int(x1)},{int(x2)})&SUBSET=N({int(y1)},{int(y2)})&format=image/tiff&geotiff:compression=LZW"
-        
+        response = fetch()
+        temp_path = None
         try:
-            response = fetch_with_retries(url, max_retries=3, timeout=10, retry_delay=2)
-            
-            with tempfile.NamedTemporaryFile(delete=False) as geotiff:
-                geotiff.write(response.content)
-            
-            try:
-                with rasterio.open(geotiff.name) as dataset:
-                    for i, point in points_list.items():
-                        row, col = dataset.index(point.x, point.y)
-                        elevation = dataset.read(1, window=((row, row + 1), (col, col + 1)))[0][0]
-                        points_list[i] = Point([point.x, point.y, max(0, elevation)])
-            finally:
-                os.remove(geotiff.name)
-            
-            return points_list
+            with tempfile.NamedTemporaryFile(delete=False) as tmp:
+                temp_path = tmp.name
+                tmp.write(response.content)
 
-        except Exception as e:
-            print(f"Failed to read height data: {e}")
-            for i, point in points_list.items():
-                points_list[i] = Point([point.x, point.y, 0.0])
-            return points_list
+            results: Dict[int, Point] = {}
 
+            with rasterio.open(tmp.name) as ds:
+                for _, row in subset.iterrows():
+                    pt: Point = row.geometry
+                    node_id: int = row.node_id
+
+                    r, c = ds.index(pt.x, pt.y)
+                    elev = ds.read(1, window=((r, r+1), (c, c+1)))[0][0]
+
+                    results[node_id] = Point(pt.x, pt.y, max(0.0, float(elev)))
+
+            return results
+        finally:
+            if temp_path is not None and os.path.exists(temp_path):
+                os.remove(temp_path)
+
+    # ---------------------------------------------------------------------
+    # UTILITIES
+    # ---------------------------------------------------------------------
+
+    def _prepare_area(self, gdf_nodes: gpd.GeoDataFrame) -> None:
+        print("Preparing spatial tiles...")
+
+        if gdf_nodes.empty:
+            self.gdf_squares = gpd.GeoDataFrame(geometry=[], crs="EPSG:3067")
+            return
+
+        area = gdf_nodes.union_all().convex_hull
+        tiles = quadrat_cut_geometry(area.buffer(10), quadrat_width=9500)
+        tile_geometries = list(tiles.geoms) if hasattr(tiles, "geoms") else [tiles]
+
+        gdf = gpd.GeoDataFrame(geometry=tile_geometries, crs="EPSG:3067")
+
+        idx = self.build_index(gdf_nodes)
+
+        gdf["has_nodes"] = gdf.geometry.apply(
+            lambda geom: any(idx.intersection(geom.bounds))
+        )
+
+        self.gdf_squares = gdf[gdf["has_nodes"]].drop(columns="has_nodes")
 
     @staticmethod
-    def build_index(network: gpd.GeoDataFrame):
+    def build_index(gdf: gpd.GeoDataFrame) -> index.Index:
         idx = index.Index()
-        for id, geom in zip(network.index, network.geometry):
-            idx.insert(id, geom.bounds)
+        for position, geom in enumerate(gdf.geometry):
+            idx.insert(position, geom.bounds)
         return idx
-
-    @staticmethod
-    def quadrat_cut_geometry(geometry, quadrat_width, min_num=3):
-        """
-        Split a Polygon or MultiPolygon up into sub-polygons of a specified size.
-
-
-        The MIT License (MIT)
-
-        Copyright (c) 2016-2024 Geoff Boeing https://geoffboeing.com/
-
-        Permission is hereby granted, free of charge, to any person obtaining a copy
-        of this software and associated documentation files (the "Software"), to deal
-        in the Software without restriction, including without limitation the rights
-        to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-        copies of the Software, and to permit persons to whom the Software is
-        furnished to do so, subject to the following condition
-
-        Parameters
-        ----------
-        geometry : shapely.geometry.Polygon or shapely.geometry.MultiPolygon
-            the geometry to split up into smaller sub-polygons
-        quadrat_width : numeric
-            the linear width of the quadrats with which to cut up the geometry (in
-            the units the geometry is in)
-        min_num : int
-            the minimum number of linear quadrat lines (e.g., min_num=3 would
-            produce a quadrat grid of 4 squares)
-
-        Returns
-        -------
-        geometry : shapely.geometry.MultiPolygon
-        """
-        # create n evenly spaced points between the min and max x and y bounds
-        west, south, east, north = geometry.bounds
-        x_num = int(np.ceil((east - west) / quadrat_width) + 1)
-        y_num = int(np.ceil((north - south) / quadrat_width) + 1)
-        x_points = np.linspace(west, east, num=max(x_num, min_num))
-        y_points = np.linspace(south, north, num=(max(y_num, min_num)))
-
-        # create a quadrat grid of lines at each of the evenly spaced points
-        vertical_lines = [LineString([(x, y_points[0]), (x, y_points[-1])]) for x in x_points]
-        horizont_lines = [LineString([(x_points[0], y), (x_points[-1], y)]) for y in y_points]
-        lines = vertical_lines + horizont_lines
-
-        # recursively split the geometry by each quadrat line
-        geometries = [geometry]
-
-        for line in lines:
-            # split polygon by line if they intersect, otherwise just keep it
-            split_geoms = [split(g, line).geoms if g.intersects(line) else [g] for g in geometries]
-            # now flatten the list and process these split geoms on the next line in the list of lines
-            geometries = [g for g_list in split_geoms for g in g_list]
-
-        return MultiPolygon(geometries)
-
-    @staticmethod
-    def process_geometries(df_el, node_dict):
-        def create_linestring(geometry_i, geometry_j):
-            """
-            Creates a LineString object from two geometry points.
-            """
-            try:
-                return LineString([geometry_i, geometry_j])
-            except Exception as e:
-                print(f"The following geometries raised exception \"{e}\"")
-                print(f"geometry_i: {geometry_i}, geometry_j: {geometry_j}")
-        """
-        Processes the geometries to map nodes to Point objects and create LineString objects.
-        """
-        # Map the jnode and inode columns to Point objects
-        df_el["geometry_j"] = df_el["To"].map(node_dict)
-        df_el["geometry_i"] = df_el["From"].map(node_dict)
-
-        # Apply the create_linestring function to each row
-        df_el['line_geometry'] = df_el.apply(lambda row: create_linestring(row["geometry_i"], row['geometry_j']) if pd.notna(row['geometry_j']) else row["geometry_i"], axis=1)
-
-        return df_el
-
-    def gradient(self, elevation_fixes=None, output=None):
-        if elevation_fixes is None:
-            elevation_fixes = Path(__file__).resolve().parent.parent / 'data' / 'elevation_fixes.csv'
-        print("Writing gradients to network...")
-        centroids = self.nodes[self.nodes["is_centroid"] == 1]
-
-        # Create a dictionary of Node to Point objects
-        node_dict = dict(zip(self.nodes["Node"], self.nodes["geometry"]))
-
-        df_fixes = pd.read_csv(elevation_fixes)
-        for i, row in df_fixes.iterrows():
-            geom = node_dict[row['node']]
-            new_geom = Point([geom.x, geom.y, row['elevation']])
-            node_dict.update({row['node']: new_geom})
-
-        df_el = self.process_geometries(self.links, node_dict)
-        gdf_el = gpd.GeoDataFrame(df_el, geometry="line_geometry", crs="EPSG:3067")
-        gdf_el['@korkeus_from'] = gdf_el.apply(lambda row: row['geometry_i'].coords[0][2], axis=1)
-        gdf_el['@korkeus_to'] = gdf_el.apply(lambda row: row['geometry_j'].coords[0][2] if row['To']>0 else 0.0, axis=1)
-        gdf = gdf_el.drop(columns=["geometry_i", "geometry_j"])
-        gdf['@kaltevuus'] = gdf.apply(lambda row: ((row['line_geometry'].coords[0][2] - row['line_geometry'].coords[1][2]) / row['line_geometry'].length) * 100 if row['To']>0 else 0.0, axis=1)
-        gdf.loc[gdf['From'].isin(centroids['Node']) | gdf['To'].isin(centroids['Node']), '@kaltevuus'] = 0.0
-
-        if output:
-            extra_links_with_gradient = gdf.rename(columns={'From':'inode','To':'jnode'}).drop(columns=['geometry','line_geometry'])
-            with open(output, 'a') as f:
-                f.write("t extra_attributes\n@hinta_aht LINK 0.0 ''\n@hinta_pt LINK 0.0 ''\n@hinta_iht LINK 0.0 ''\n@pyoratieluokka LINK 0.0 'pyoratieluokka'\n@kaltevuus LINK 0.0 'kaltevuus'\n@korkeus_from LINK 0.0 'korkeus_from'\n@korkeus_to LINK 0.0 'korkeus_to'\nend extra_attributes\n")
-                extra_links_with_gradient.to_string(f, index=None)
-        else:
-            return gdf
-

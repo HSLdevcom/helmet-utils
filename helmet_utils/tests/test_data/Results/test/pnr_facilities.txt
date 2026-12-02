@@ -1,0 +1,2 @@
+	cost	shops	capacity	used_capacity	time
+35039	3	78	640	7	0.0

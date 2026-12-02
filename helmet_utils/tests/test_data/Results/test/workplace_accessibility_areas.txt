@@ -1,0 +1,8 @@
+	hw
+helsinki_cbd	616986.25000
+helsinki_other	123740.21875
+espoo_vant_kau	164564.98438
+surround_train	21071.38672
+surround_other	0.00000
+peripheral	0.00000
+all	491743.12500

@@ -1,0 +1,7 @@
+		34102	34500
+Helsinki	5	3
+Espoo		2	7
+Salo		1	2
+Raasepori	3	5
+34102		1	4
+34500		3	4

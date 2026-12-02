@@ -1,0 +1,19 @@
+
+Assigned demand
+	car_work	car_leisure	transit_work	transit_leisure	bike_work	bike_leisure	trailer_truck	truck	van
+aht	      99	      64	     232	      80	      72	      17	     304	     331	     338
+pt	      21	      81	      40	      72	      14	      24	     323	     351	     356
+iht	      73	     152	     113	     164	      36	      64	     304	     331	     339
+
+HS15 mode shares (tour-based)
+car	21.20%
+park_and_ride	0.12%
+transit	19.37%
+bike	7.56%
+walk	51.75%
+
+HS15 mode shares (trip-based with secondary destinations)
+car	22.22%
+transit	20.77%
+bike	7.64%
+walk	49.38%

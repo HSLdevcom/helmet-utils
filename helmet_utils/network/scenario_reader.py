@@ -2,7 +2,7 @@ from pathlib import Path
 import pandas as pd
 import geopandas as gpd
 from shapely.geometry import Point, LineString, MultiPoint
-from .emme_network import EmmeNetwork
+from .emme_network import Node, Link, EmmeNetwork
 from .transit_network import TransitNetwork
 from .emme_scenario import EmmeScenario
 import re
@@ -27,7 +27,7 @@ class ScenarioReader:
 
     def __init__(self, scenario_directory) -> None:
         self.input_folder = scenario_directory
-        print("Currently only supports an Emme/Helmet scenario that has not been run. Make sure that data has not been lost if the model has run.")
+        print("Support for a scenario that has run is a work in progress. Make sure that data has not been lost if the model has run.")
         self.scenario_dir = Path(scenario_directory)
         # Network
         self.base_network_file = next(self.scenario_dir.glob('base_network*.txt'), None)
@@ -49,7 +49,7 @@ class ScenarioReader:
         self.turns_file = next(self.scenario_dir.glob('turns_*.txt'), None)
         self.vehicles_file = next(self.scenario_dir.glob('vehicles_*.txt'), None)
         # Process the files if they exist
-        if self.base_network_file:
+        if self.base_network_file is not None:
             self.gdf_nodes, self.df_links = self._extract_df_from_base_network()
             # Create a dictionary to map node geometries to node numbers
             self.node_dict = dict(zip(self.gdf_nodes['Node'], self.gdf_nodes['geometry']))
@@ -58,11 +58,53 @@ class ScenarioReader:
 
 
     def scenario(self) -> EmmeScenario:
-        gdf_links = self.links_to_gdf()
+        # Parse nodes
+        nodes = {}
+        for _, row in self.gdf_nodes.iterrows():
+            node_id = int(row['Node'])
+            geometry = row['geometry']
+            ui1 = row.get('Data1', None)
+            ui2 = row.get('Data2', None)
+            ui3 = row.get('Data3', None)
+            label = row.get('Label', '')
+            is_centroid = 1 if str(row.get('c', 'a')).startswith('a*') else 0
+            extra_attrs = {
+                k: row[k]
+                for k in row.index
+                if k not in ['Node', 'geometry', 'Data1', 'Data2', 'Data3', 'Label', 'c', 'X-coord', 'Y-coord']
+            }
+            nodes[node_id] = Node(node_id, geometry, ui1, ui2, ui3, label, is_centroid, extra_attrs)
+        # Parse links
+        links = {}
+        
+        if self.extra_links_file is not None:
+            df_extra_links, _ = self.extra_attributes_to_df(self.extra_links_file)
+            self.df_links = self.df_links.merge(
+                df_extra_links,
+                left_on=['From', 'To'],
+                right_on=['inode', 'jnode'],
+                how='left'
+            ).drop(columns=['inode', 'jnode'])
 
-        gdf_links['From'] = gdf_links['From'].astype('int64')
-        gdf_links['To'] = gdf_links['To'].astype('int64')
-        network = EmmeNetwork(gdf_links, geometry='geometry', crs='EPSG:3879')
+        for _, row in self.df_links.iterrows():
+            from_id = int(row['From'])
+            to_id = int(row['To'])
+            if from_id not in nodes or to_id not in nodes:
+                continue
+            from_node = nodes[from_id]
+            to_node = nodes[to_id]
+            length = float(row['Length'])
+            modes = row['Modes']
+            typ = int(row['Typ'])
+            lan = float(row['Lan'])
+            vdf = int(row['VDF'])
+            ul1 = row.get('Data1', None)
+            ul2 = row.get('Data2', None)
+            ul3 = row.get('Data3', None)
+            extra_attrs = {k: row[k] for k in row.index if k not in ['From', 'To', 'Length', 'Modes', 'Typ', 'Lan', 'VDF', 'Data1', 'Data2', 'Data3']}
+            link = Link(from_node, to_node, length, modes, typ, lan, vdf, ul1, ul2, ul3, extra_attrs)
+            links[link.id] = link
+        network = EmmeNetwork(nodes, links)
         transit = self.transit()
         link_shape = self.import_link_shape()
         modes = self.import_modes()
@@ -72,8 +114,9 @@ class ScenarioReader:
 
 
     def _extract_df_from_base_network(self):
-        with open(self.base_network_file, 'r') as file:
-            lines = file.readlines()
+        if self.base_network_file is not None:
+            with open(self.base_network_file, 'r') as file:
+                lines = file.readlines()
 
         # Identifiers for the start of each table
         nodes_start = 't nodes'
@@ -87,7 +130,7 @@ class ScenarioReader:
         reading_nodes = False
         reading_links = False
 
-        # Regular expression to fix centroids with missing space after 'a*'
+        # Regular expression to fix lines with missing space after 'a*'
         node_line_regex = re.compile(r'^(a\*)\s*(\d+)')
 
         # Process each line in the file
@@ -149,58 +192,6 @@ class ScenarioReader:
         gdf_nodes = gpd.GeoDataFrame(df_nodes, geometry="geometry", crs="EPSG:3879")
         return gdf_nodes, df_links
         
-    def nodes_to_gdf(self):
-        self.df_nodes['geometry'] = self.df_nodes.apply(lambda row: Point(row['X-coord'], row['Y-coord']), axis=1)
-        return gpd.GeoDataFrame(self.df_nodes, geometry="geometry", crs="EPSG:3879")
-
-    def links_to_gdf(self, include_node_data=True):     
-        # Map geometries to the 'From' and 'To' columns
-        self.df_links['geometry_from'] = self.df_links['From'].map(self.node_dict)
-        self.df_links['geometry_to'] = self.df_links['To'].map(self.node_dict)
-
-        # Create LineStrings from geometries
-        self.df_links['geometry'] = self.df_links.apply(lambda row: LineString([row['geometry_from'], row['geometry_to']]), axis=1)
-        self.df_links = self.df_links.drop(columns=['geometry_from', 'geometry_to'])
-
-        # Read extra links file if it exists
-        if self.extra_links_file:
-            df_extra_links, _ = self.extra_attributes_to_df(self.extra_links_file)
-            self.df_links = self.df_links.merge(df_extra_links, left_on=['From', 'To'], right_on=['inode', 'jnode'], how='left').drop(columns=['inode', 'jnode'])
-
-        # Read netfield links file if it exists
-        if self.netfield_links_file:
-            df_netfield_links = self._netfield_links_to_df()
-            try:
-                self.df_links = self.df_links.merge(df_netfield_links, left_on=['From', 'To'], right_on=['inode', 'jnode'], how='left')
-            except KeyError:
-                self.df_links = self.df_links.merge(df_netfield_links, on=['From', 'To'], how='left')
-
-        if include_node_data:
-            # Find orphan nodes with no connecting links
-            all_nodes = set(self.gdf_nodes['Node'])
-            linked_nodes = set(self.df_links['From']).union(set(self.df_links['To']))
-            orphan_nodes = all_nodes - linked_nodes
-
-            # Create DataFrame for orphan nodes with their geometries
-            orphan_df = self.gdf_nodes[self.gdf_nodes['Node'].isin(orphan_nodes)].copy()
-            orphan_df['From'] = orphan_df['Node']
-            orphan_df['To'] = 0  # No node has this id, used to find orphan nodes when exporting
-            orphan_df['geometry'] = orphan_df['geometry']
-
-            # Append orphan nodes to links DataFrame
-            self.df_links = pd.concat([self.df_links, orphan_df[['From', 'To', 'geometry']]], ignore_index=True)
-
-            # Merge node data for 'From' nodes
-            self.df_links = self.df_links.merge(self.gdf_nodes.add_suffix('_from'), left_on='From', right_on='Node_from', how='left')
-            # Merge node data for 'To' nodes
-            self.df_links = self.df_links.merge(self.gdf_nodes.add_suffix('_to'), left_on='To', right_on='Node_to', how='left')
-            self.df_links['is_connector'] = self.df_links.apply(lambda row: 1 if row['c_to']=='a*' or row['c_from']=='a*' else 0, axis=1)
-            self.df_links = self.df_links.drop(columns=['c', 'c_to', 'Node_from', 'Node_to', 'X-coord_from', 'X-coord_to', 'Y-coord_from', 'Y-coord_to','geometry_from', 'geometry_to'])
-
-        
-        # Convert to GeoDataFrame
-        return gpd.GeoDataFrame(self.df_links, geometry='geometry', crs='EPSG:3879')
-
     def extra_attributes_to_df(self, extra_attributes_file):
         with open(extra_attributes_file, 'r') as file:
             # Skip lines until the end of the header
@@ -221,131 +212,141 @@ class ScenarioReader:
             df_extra_attributes = pd.read_csv(file, names=columns, sep=r'\s+')
         return df_extra_attributes, header
     
-    def _netfield_links_to_df(self):
-        with open(self.netfield_links_file, 'r') as file:
-            # Skip lines until the end of the header
-            header = []
-            while True:
-                line = file.readline()
-                if line.startswith('t network_fields'):
-                    continue
-                elif line.startswith('end network_fields'):
-                    break
-                else:
-                    header.append(line)
-            
-            # The next line contains the column names
-            columns = file.readline().strip().split()
-            
-            # Read the rest of the file into a DataFrame
-            df_netfield_links = pd.read_csv(file, names=columns, sep=r'\s+')
-        
-        return df_netfield_links
-    
     def _extra_segments_to_df(self):
         # Extra segments has a weird structure, requires its own parser
         data = []
-        with open(self.extra_segments_file, 'r') as file:
-            header = []
-            while True:
-                line = file.readline()
-                if line.startswith('t extra_attributes'):
-                    continue
-                elif line.startswith('end extra_attributes'):
-                    break
-                else:
-                    header.append(line)
-            # The next line contains the column names
-            columns = file.readline().strip().split()
-            columns.append('Segment_num')  # Add segment_num to columns
-            current_line_id = None
-            segment_num = 0
-            for line in file.readlines():
-                parts = line.strip().split("'")
-                line_id = str(parts[1]).strip()
-                if line_id != current_line_id:
-                    current_line_id = line_id
-                    segment_num = 1
-                else:
-                    segment_num += 1
-                data.append([line_id] + parts[2].strip().split() + [segment_num])  # Add segment_num to data
+        if self.extra_segments_file is not None:
+            with open(self.extra_segments_file, 'r') as file:
+                header = []
+                while True:
+                    line = file.readline()
+                    if line.startswith('t extra_attributes'):
+                        continue
+                    elif line.startswith('end extra_attributes'):
+                        break
+                    else:
+                        header.append(line)
+                # The next line contains the column names
+                columns = file.readline().strip().split()
+                columns.append('Segment_num')  # Add segment_num to columns
+                current_line_id = None
+                segment_num = 0
+                for line in file.readlines():
+                    parts = line.strip().split("'")
+                    line_id = str(parts[1]).strip()
+                    if line_id != current_line_id:
+                        current_line_id = line_id
+                        segment_num = 1
+                    else:
+                        segment_num += 1
+                    data.append([line_id] + parts[2].strip().split() + [segment_num])  # Add segment_num to data
 
-        df_segments = pd.DataFrame(data, columns=columns)
-        df_segments = df_segments.rename(columns={'line': 'Line', 'segment_num': 'Segment_num'})
-        return df_segments
+            df_segments = pd.DataFrame(data, columns=columns)
+            df_segments = df_segments.rename(columns={'line': 'Line', 'segment_num': 'Segment_num'})
+            return df_segments
+        return None
+    
+    def _netfield_links_to_df(self):
+        if self.netfield_links_file is not None:
+            with open(self.netfield_links_file, 'r') as file:
+                # Skip lines until the end of the header
+                header = []
+                while True:
+                    line = file.readline()
+                    if line.startswith('t network_fields'):
+                        continue
+                    elif line.startswith('end network_fields'):
+                        break
+                    else:
+                        header.append(line)
+                
+                # The next line contains the column names
+                columns = file.readline().strip().split()
+                
+                # Read the rest of the file into a DataFrame
+                df_netfield_links = pd.read_csv(file, names=columns, sep=r'\s+')
+            
+            return df_netfield_links
+        return None
     
     def _netfield_segments_to_df(self):
         data = []
-        with open(self.netfield_segments_file, 'r') as file:
-            # Skip lines until the end of the header
-            while True:
-                line = file.readline()
-                if line.startswith('end network_fields'):
-                    break
+        if self.netfield_segments_file is not None:
+            with open(self.netfield_segments_file, 'r') as file:
+                # Skip lines until the end of the header
+                while True:
+                    line = file.readline()
+                    if line.startswith('end network_fields'):
+                        break
 
-            # The next line contains the column names
-            columns = file.readline().strip().split()
-            columns.append('segment_num')  # Add segment_num to columns
-            current_line_id = None
-            segment_num = 0
-            for line in file.readlines():
-                parts = line.strip().split("'")
-                line_id = parts[1].strip()
-                if line_id != current_line_id:
-                    current_line_id = line_id
-                    segment_num = 1
-                else:
-                    segment_num += 1
-                data.append([line_id] + parts[2].strip().split() + [parts[3]] + [segment_num])  # Add segment_num to data
+                # The next line contains the column names
+                columns = file.readline().strip().split()
+                columns.append('segment_num')  # Add segment_num to columns
+                current_line_id = None
+                segment_num = 0
+                for line in file.readlines():
+                    parts = line.strip().split("'")
+                    line_id = parts[1].strip()
+                    if line_id != current_line_id:
+                        current_line_id = line_id
+                        segment_num = 1
+                    else:
+                        segment_num += 1
+                    data.append([line_id] + parts[2].strip().split() + [parts[3]] + [segment_num])  # Add segment_num to data
 
-        df_netfield_segments = pd.DataFrame(data, columns=columns)
-        df_netfield_segments = df_netfield_segments.rename(columns={'line': 'Line', 'segment_num': 'Segment_num'})
-        return df_netfield_segments
+            df_netfield_segments = pd.DataFrame(data, columns=columns)
+            df_netfield_segments = df_netfield_segments.rename(columns={'line': 'Line', 'segment_num': 'Segment_num'})
+            return df_netfield_segments
+        return None
     
     def _netfield_transit_lines_to_df(self):
         data = []
-        with open(self.netfield_transit_lines_file, 'r') as file:
-            # Skip lines until the end of the header
-            while True:
-                line = file.readline()
-                if line.startswith('end network_fields'):
-                    break
-            
-            # The next line contains the column names
-            columns = file.readline().strip().split()
-            for line in file.readlines():
-                parts = re.split("'\s+'", line.strip())
-                data.append([part.strip("'").strip() for part in parts])  # Add segment_num to data
-            
-        # Read the rest of the file into a DataFrame
-        df_netfield_transit_lines = pd.DataFrame(data, columns=columns)
-        return df_netfield_transit_lines
+        if self.netfield_transit_lines_file is not None:
+            with open(self.netfield_transit_lines_file, 'r') as file:
+                # Skip lines until the end of the header
+                while True:
+                    line = file.readline()
+                    if line.startswith('end network_fields'):
+                        break
+                
+                # The next line contains the column names
+                columns = file.readline().strip().split()
+                for line in file.readlines():
+                    parts = re.split(r"\s+", line.strip())
+                    data.append([part.strip("'").strip() for part in parts])  # Add segment_num to data
+                
+            # Read the rest of the file into a DataFrame
+            df_netfield_transit_lines = pd.DataFrame(data, columns=columns)
+            return df_netfield_transit_lines
+        return None
     
     
     def extra_transit_lines_to_df(self):
-        with open(self.extra_transit_lines_file, 'r') as file:
-            # Skip lines until the end of the header
-            while True:
-                line = file.readline()
-                if line.startswith('end extra_attributes'):
-                    break
-            
-            # The next line contains the column names
-            columns = file.readline().strip().split()
-            columns[0] = 'Line'
-            rows = []
-            for line in file.readlines():
-                sections = line.split()
-                linenum = sections[0].strip("'").strip()
-                try:
-                    aht, pt, iht = sections[2:]
-                except ValueError:
-                    aht, pt, iht = sections[1:]
-                rows.append([linenum, aht, pt, iht])
-            
-            # Read the rest of the file into a DataFrame
-            df_headways = pd.DataFrame(rows, columns=columns)
-        return df_headways
+        if self.extra_transit_lines_file is not None:
+            with open(self.extra_transit_lines_file, 'r') as file:
+                # Skip lines until the end of the header
+                while True:
+                    line = file.readline()
+                    if line.startswith('end extra_attributes'):
+                        break
+                
+                # The next line contains the column names
+                columns = file.readline().strip().split()
+                columns[0] = 'Line'
+                rows = []
+                for line in file.readlines():
+                    sections = line.split()
+                    linenum = sections[0].strip("'").strip()
+                    try:
+                        aht, pt, iht = sections[2:]
+                    except ValueError:
+                        aht, pt, iht = sections[1:]
+                    rows.append([linenum, aht, pt, iht])
+                
+                # Read the rest of the file into a DataFrame
+                df_headways = pd.DataFrame(rows, columns=columns)
+            return df_headways
+        return None
     
     def transit(self):
         segments, transit_lines, stops = self.parse_transit()
@@ -356,96 +357,112 @@ class ScenarioReader:
 
 
     def parse_transit(self):
-        with open(self.transit_lines_file, 'r') as file:
-            lines = file.readlines()
-        
-        # Read the extra attributes file, skipping the lines before the column names
-        df_headways = self.extra_transit_lines_to_df()
-
-        # Identifiers for the start of each transit line
-        transit_line_header = "a'"
-        transit_line_route = "path="
-        transit_line_end = "c '"
-
-        # Dictionary to hold the lines for each transit line
-        transit_lines = []
-        transit_line_routes = {}
-        transit_line_stops = {}
-        transit_lines_data = []
-
-        # Flags to identify which part we're currently reading
-        reading_transit_routes = False
-
-        # Temporary variables to hold data
-        current_line_code = None
-        single_route = []
-
-        # Process each line in the file
-        for line in lines:
-            if transit_line_header in line: # Get the line header for the current transit line
-                current_line_code = str(line.split("'")[1]).strip()
-                direction = current_line_code[-1]
-                parts = line.split()
-                mod, veh, headwy, speed = parts[1:5]
-                description = ' '.join(parts[5:-3]).strip("'")
-                data1, data2, data3 = map(float, parts[-3:])
-            elif transit_line_route in line: # Start reading the route for the current transit line
-                reading_transit_routes = True
-                single_route = []  # Reset the route list for a new transit line
-                single_route_numbers = []
-                continue
-            elif transit_line_end in line and current_line_code: # Save the route data for the transit line
-                first_dwt = line.split('dwt=')[1].split()[0]  # Extract first_dwt
-                transit_lines.append([current_line_code, direction, mod, int(veh), float(headwy), float(speed), description, data1, data2, data3, first_dwt])
-                route_stops, transit_lines_data = self.separate_route_links(single_route, transit_lines_data, current_line_code)
-                transit_line_routes[current_line_code] = [self.node_dict[int(node_id)] for node_id in single_route_numbers]
-                transit_line_stops[current_line_code] = [self.node_dict[int(node_id)] for node_id in route_stops]
-                reading_transit_routes = False
-                current_line_code = None  # Reset the line code for the next transit line
-                direction = None
-            # If no other indicators are found, we're between header and end, or reading the route data
-            if reading_transit_routes and line and not (line.startswith(transit_line_route) or line.startswith(transit_line_end)):
-                node_id = int(line.split()[0])
-                single_route_numbers.append(node_id)
-                single_route.append(line)  # Add the route data, skipping the identifier line
+        if self.transit_lines_file is not None:
+            with open(self.transit_lines_file, 'r') as file:
+                lines = file.readlines()
             
-        df_routes = pd.DataFrame(transit_lines_data, columns=['Line', 'Segment_num', 'From', 'To', 'dwt', 'lay', 'ttf', 'us1', 'us2', 'us3', 'geometry'])
+            # Read the extra attributes file, skipping the lines before the column names
+            df_headways = self.extra_transit_lines_to_df()
 
-        df_transit_lines = pd.DataFrame(transit_lines, columns=['Line', 'Direction', 'Mod', 'Veh', 'Headwy', 'Speed', 'Description', 'Data1', 'Data2', 'Data3', 'first_dwt'])
-        if self.netfield_transit_lines_file:
-            df_netfield_transit_lines = self._netfield_transit_lines_to_df()
-            df_transit_lines_with_geom = df_transit_lines.merge(df_netfield_transit_lines, left_on="Line", right_on='line', how='left')
-        else:
-            df_transit_lines_with_geom = df_transit_lines.copy()
-        
-        df_transit_stops = df_transit_lines.copy()
-        df_transit_stops['geometry'] = df_transit_stops['Line'].map(lambda x: MultiPoint(transit_line_stops.get(x, [])))
-        df_transit_lines_with_geom['geometry'] = df_transit_lines_with_geom['Line'].map(lambda x: LineString(transit_line_routes.get(x, [])))
-        df_transit_lines_with_geom = pd.merge(df_transit_lines_with_geom, df_headways, on="Line", how='left')
+            # Identifiers for the start of each transit line
+            transit_line_header = "a'"
+            transit_line_route = "path="
+            transit_line_end = "c '"
 
-        df_routes.set_index(['Line', 'Segment_num'], inplace=True)
-        df_transit_lines.set_index('Line', inplace=True)
-        combined_gdf = df_routes.merge(df_transit_lines, left_index=True, right_index=True, how='left')
-        if self.extra_segments_file:
-            df_extra_segments = self._extra_segments_to_df().drop(columns=['inode', 'jnode'])
-            df_extra_segments.set_index(['Line', 'Segment_num'], inplace=True)
-            combined_gdf = combined_gdf.merge(df_extra_segments, left_index=True, right_index=True, how='left')
-            if 'loop_idx_y' in combined_gdf.columns:
-                combined_gdf = combined_gdf.drop(columns=['loop_idx_y'])
+            # Dictionary to hold the lines for each transit line
+            transit_lines = []
+            transit_line_routes = {}
+            transit_line_stops = {}
+            transit_lines_data = []
 
-        
-        if self.netfield_segments_file:
-            df_netfield_segments = self._netfield_segments_to_df().drop(columns=['inode', 'jnode'])
-            df_netfield_segments.set_index(['Line', 'Segment_num'], inplace=True)
-            combined_gdf = combined_gdf.merge(df_netfield_segments, left_index=True, right_index=True, how='left')        
+            # Flags to identify which part we're currently reading
+            reading_transit_routes = False
 
-        # Convert the DataFrames to GeoDataFrames
-        transit_segments_gdf = gpd.GeoDataFrame(combined_gdf, crs='EPSG:3879')  # Full data, each segment of each line
-        transit_lines_gdf = gpd.GeoDataFrame(df_transit_lines_with_geom, geometry="geometry", crs='EPSG:3879')  # Complete routes of each line
-        stops_gdf = gpd.GeoDataFrame(df_transit_stops, geometry='geometry', crs='EPSG:3879')  # Stops of each line as a MultiPoint
+            # Temporary variables to hold data
+            current_line_code = None
+            single_route = []
 
-        return transit_segments_gdf, transit_lines_gdf, stops_gdf
+            # Process each line in the file
+            for line in lines:
+                if transit_line_header in line: # Get the line header for the current transit line
+                    current_line_code = str(line.split("'")[1]).strip()
+                    direction = current_line_code[-1]
+                    parts = line.split()
+                    mod, veh, headwy, speed = parts[1:5]
+                    description = ' '.join(parts[5:-3]).strip("'")
+                    data1, data2, data3 = map(float, parts[-3:])
+                elif transit_line_route in line: # Start reading the route for the current transit line
+                    reading_transit_routes = True
+                    single_route = []  # Reset the route list for a new transit line
+                    single_route_numbers = []
+                    continue
+                elif transit_line_end in line and current_line_code: # Save the route data for the transit line
+                    first_dwt = line.split('dwt=')[1].split()[0]  # Extract first_dwt
+                    transit_lines.append([current_line_code, direction, mod, int(veh), float(headwy), float(speed), description, data1, data2, data3, first_dwt])
+                    route_stops, transit_lines_data = self.separate_route_links(single_route, transit_lines_data, current_line_code)
+                    transit_line_routes[current_line_code] = [self.node_dict[int(node_id)] for node_id in single_route_numbers]
+                    transit_line_stops[current_line_code] = [self.node_dict[int(node_id)] for node_id in route_stops]
+                    reading_transit_routes = False
+                    current_line_code = None  # Reset the line code for the next transit line
+                    direction = None
+                # If no other indicators are found, we're between header and end, or reading the route data
+                if reading_transit_routes and line and not (line.startswith(transit_line_route) or line.startswith(transit_line_end)):
+                    node_id = int(line.split()[0])
+                    single_route_numbers.append(node_id)
+                    single_route.append(line)  # Add the route data, skipping the identifier line
+                
+            df_routes = pd.DataFrame(transit_lines_data, columns=['Line', 'Segment_num', 'From', 'To', 'dwt', 'lay', 'ttf', 'us1', 'us2', 'us3', 'geometry'])
+
+            df_transit_lines = pd.DataFrame(transit_lines, columns=['Line', 'Direction', 'Mod', 'Veh', 'Headwy', 'Speed', 'Description', 'Data1', 'Data2', 'Data3', 'first_dwt'])
+            if self.netfield_transit_lines_file is not None:
+                df_netfield_transit_lines = self._netfield_transit_lines_to_df()
+                df_transit_lines_with_geom = df_transit_lines.merge(df_netfield_transit_lines, left_on="Line", right_on='line', how='left')
+            else:
+                df_transit_lines_with_geom = df_transit_lines.copy()
+            
+            df_transit_stops = df_transit_lines.copy()
+            df_transit_stops['geometry'] = df_transit_stops['Line'].map(lambda x: MultiPoint(transit_line_stops.get(x, [])))
+            df_transit_lines_with_geom['geometry'] = df_transit_lines_with_geom['Line'].map(lambda x: LineString(transit_line_routes.get(x, [])))
+            df_transit_lines_with_geom = pd.merge(df_transit_lines_with_geom, df_headways, on="Line", how='left')
+
+            df_routes.set_index(['Line', 'Segment_num'], inplace=True)
+            df_transit_lines.set_index('Line', inplace=True)
+            combined_gdf = df_routes.merge(df_transit_lines, left_index=True, right_index=True, how='left')
+            if self.extra_segments_file is not None:
+                df_extra_segments = self._extra_segments_to_df().drop(columns=['inode', 'jnode'])
+                df_extra_segments.set_index(['Line', 'Segment_num'], inplace=True)
+                combined_gdf = combined_gdf.merge(df_extra_segments, left_index=True, right_index=True, how='left')
+                if 'loop_idx_y' in combined_gdf.columns:
+                    combined_gdf = combined_gdf.drop(columns=['loop_idx_y'])
+
+
+            
+            if self.netfield_segments_file is not None:
+                df_netfield_segments = self._netfield_segments_to_df().drop(columns=['inode', 'jnode'])
+                df_netfield_segments.set_index(['Line', 'Segment_num'], inplace=True)
+                combined_gdf = combined_gdf.merge(df_netfield_segments, left_index=True, right_index=True, how='left')        
+
+            # Convert the DataFrames to GeoDataFrames
+            transit_segments_gdf = gpd.GeoDataFrame(combined_gdf, crs='EPSG:3879')  # Full data, each segment of each line
+            transit_lines_gdf = gpd.GeoDataFrame(df_transit_lines_with_geom, geometry="geometry", crs='EPSG:3879')  # Complete routes of each line
+            stops_gdf = gpd.GeoDataFrame(df_transit_stops, geometry='geometry', crs='EPSG:3879')  # Stops of each line as a MultiPoint
+
+            return transit_segments_gdf, transit_lines_gdf, stops_gdf
+        return None, None, None
     
+    def check_and_convert_to_str(self, column):
+        problematic_values = []
+        converted_values = []
+        for value in column:
+            try:
+                converted_values.append(str(value))
+            except Exception as e:
+                problematic_values.append(value)
+        if problematic_values:
+            print(f"Problematic values that cannot be converted to string: {problematic_values}")
+        else: 
+            print("All values successfully converted to string.")
+        return converted_values
 
     def separate_route_links(self, single_route, transit_lines_data, current_line_code):
         route_stops = []
